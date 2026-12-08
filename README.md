@@ -9,7 +9,7 @@ I use this repository to keep notes, small programs, experiments, and project wo
 1. Programming fundamentals — C and Python
 2. Linux and command-line tools
 3. Computer networking
-4. Computer architecture and assembly
+4. Computer architecture
 5. Operating-system concepts and internals
 6. Defensive security and digital forensics
 7. Reverse engineering and malware analysis
@@ -21,7 +21,6 @@ I use this repository to keep notes, small programs, experiments, and project wo
 |---|---|
 | `C/` | C programs and programming projects |
 | `Python/` | Python scripts and beginner projects |
-| `Assembly/` | Assembly-language experiments |
 | `Linux/` | Linux notes and command-line learning |
 | `Networking/` | Networking concepts and experiments |
 | `Computer-Architecture/` | Computer architecture notes |
@@ -39,27 +38,17 @@ I use this repository to keep notes, small programs, experiments, and project wo
 ## Existing Work
 
 ### C
-- Calculator
+- Basic calculator
 - Shape calculator
 - To-do CLI
 - Trigonometry calculator
-- Contact-management and bank-account-management programs
-- Memory allocator experiments
-- Nova OS simulator
+- Contact-management program
+- Bank-account-management program
 
 ### Python
 - Calculator
 - Shape calculator
 - Bank management system
-
-### Assembly
-- Addition
-- Summing numbers
-- Searching for a number
-- Finding the largest number
-
-### Networking
-- [Chat over Sockets](https://github.com/sagun-labs/chat-over-sockets) — a separate Python TCP client-server project.
 
 ## How I Document Work
 
