@@ -30,7 +30,7 @@ I use this repository to keep notes, small programs, experiments, and project wo
 | `Malware-Analysis/` | Safe, defensive malware-analysis learning |
 | `CTFs/` | CTF notes and write-ups |
 | `Labs/` | Hands-on experiments |
-| `Notes/` | General computer science notes |
+| `Notes/` | General computer science notes, including the [Linux filesystem hierarchy](Notes/Linux-Filesystem-Hierarchy.md) |
 | `Books/` | Reading notes and references |
 | `Resources/` | Useful learning resources |
 | `Projects/` | Larger projects that span topics |
