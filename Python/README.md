@@ -5,7 +5,7 @@ A space for Python learning notes and documentation.
 ## Learning Materials
 
 - [Introduction to Python](Introduction-to-Python.md)
-- [Python Fundamentals](Python-Fundamentals.html)
+- [Python Fundamentals](Python-Fundamentals.md)
 
 ## About
 
