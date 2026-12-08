@@ -19,8 +19,8 @@ I use this repository to keep notes, small programs, experiments, and project wo
 
 | Directory | Purpose |
 |---|---|
-| `C/` | C programs and programming projects |
-| `Python/` | Python scripts and beginner projects |
+| `C/` | C learning notes and documentation |
+| `Python/` | Python learning notes and documentation |
 | `Linux/` | Linux notes and command-line learning |
 | `Networking/` | Networking concepts and experiments |
 | `Computer-Architecture/` | Computer architecture notes |
@@ -34,21 +34,6 @@ I use this repository to keep notes, small programs, experiments, and project wo
 | `Books/` | Reading notes and references |
 | `Resources/` | Useful learning resources |
 | `Projects/` | Larger projects that span topics |
-
-## Existing Work
-
-### C
-- Basic calculator
-- Shape calculator
-- To-do CLI
-- Trigonometry calculator
-- Contact-management program
-- Bank-account-management program
-
-### Python
-- Calculator
-- Shape calculator
-- Bank management system
 
 ## How I Document Work
 
