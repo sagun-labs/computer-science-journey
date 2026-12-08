@@ -1,30 +1,24 @@
-# C
+# C Projects
 
-C language programs and small projects created while learning programming fundamentals.
+This folder contains C programs and small projects created while learning programming fundamentals.
+
+Choose a project below to open its documentation. Each project README explains what it does, lists the concepts practiced, and links directly to its source code.
 
 ## Projects
 
-| File or directory | Description |
+| Project | What it covers |
 |---|---|
-| `calculator.c` | Basic command-line calculator. |
-| `Shape-Calculator/` | Shape calculator project. |
-| `Calculator/` | Calculator project and its documentation. |
-| `TodoCLI.c` | Command-line to-do project. |
-| `TrigCalc.c` | Trigonometry calculator. |
-| `bank-account-management-system` | Bank-account-management practice program. |
-| `contact-management-system-c` | Contact-management practice program. |
+| [Basic Calculator](Calculator/README.md) | Arithmetic operations and menu-driven input. |
+| [Shape Calculator](Shape-Calculator/README.md) | Area and perimeter calculations for common shapes. |
+| [Todo CLI](Todo-CLI/README.md) | A simple task manager using structures and arrays. |
+| [Trigonometry Calculator](Trigonometry-Calculator/README.md) | Sine, cosine, and tangent ratios. |
+| [Bank Account Management](Bank-Account-Management/README.md) | Basic account records, deposits, and withdrawals in memory. |
+| [Contact Management](Contact-Management/README.md) | Add, display, search, and delete contacts. |
 
-## Running a C File
+## Compile and run
 
-Compile a standalone source file with GCC, for example:
+Each project README includes its own compile and run commands. The examples use GCC.
 
-```bash
-gcc calculator.c -o calculator
-./calculator
-```
+## About this collection
 
-For files in project directories, follow any project-specific README or build instructions.
-
-## Notes
-
-These are learning projects. The goal is to understand the fundamentals, write clearer code, and improve each project over time.
+These are learning projects. The documentation describes the current code; it does not imply that every program has been professionally tested or is production-ready.
