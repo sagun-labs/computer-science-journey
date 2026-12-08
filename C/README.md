@@ -1,21 +1,18 @@
 # C
 
-C language programs and experiments collected while learning programming fundamentals and low-level concepts.
+C language programs and small projects created while learning programming fundamentals.
 
-## Programs
+## Projects
 
 | File or directory | Description |
 |---|---|
 | `calculator.c` | Basic command-line calculator. |
-| `TrigCalc.c` | Trigonometry calculator. |
-| `TodoCLI.c` | Command-line to-do project. |
 | `Shape-Calculator/` | Shape calculator project. |
-| `Calculator/` | Calculator project folder and its documentation. |
-| `bank-account-management-system` | Bank-account-management program. |
-| `contact-management-system-c` | Contact-management program. |
-| `file_organizer_v1.c` | File-organization experiment. |
-| `memory_allocator_v1.c`, `memory_allocator_v2.c` | Memory-allocation learning experiments. |
-| `nova-os-simulator.c` | Operating-system concept simulator. |
+| `Calculator/` | Calculator project and its documentation. |
+| `TodoCLI.c` | Command-line to-do project. |
+| `TrigCalc.c` | Trigonometry calculator. |
+| `bank-account-management-system` | Bank-account-management practice program. |
+| `contact-management-system-c` | Contact-management practice program. |
 
 ## Running a C File
 
@@ -30,4 +27,4 @@ For files in project directories, follow any project-specific README or build in
 
 ## Notes
 
-These are educational projects and experiments. They are kept as part of an evolving learning record.
+These are learning projects. The goal is to understand the fundamentals, write clearer code, and improve each project over time.
