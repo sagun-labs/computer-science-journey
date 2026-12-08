@@ -1,26 +1,34 @@
-# 🧮 C Calculator
+# C Calculator
 
-A simple command-line calculator built in **C** as my first project in my **Computer Science Journey**.
+A simple command-line calculator built in C.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C-Programming-blue?style=flat-square&logo=c" />
-  <img src="https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square" />
-</p>
+## Features
 
-### ✨ Features
+- Addition
+- Subtraction
+- Multiplication
+- Division
+- Division-by-zero protection
+- Repeat calculations
 
-* ➕ Addition
-* ➖ Subtraction
-* ✖️ Multiplication
-* ➗ Division
-* 🛡️ Division-by-zero protection
-* 🔄 Repeat calculations
+## Concepts practiced
 
-### 🧠 Concepts Used
+Variables, `scanf()`, `printf()`, `switch`, `if/else`, `do...while`, and `break`.
 
-`Variables` · `scanf()` · `printf()` · `switch` · `if/else` · `do...while` · `break`
+## Source code
 
-### 📸 Example
+[View `calculator.c`](calculator.c)
+
+## Compile and run
+
+From this directory:
+
+```bash
+gcc calculator.c -o calculator
+./calculator
+```
+
+## Example
 
 ```text
 Enter the num1: 25
@@ -29,5 +37,3 @@ Enter the num2: 4
 
 25.00 * 4.00 = 100.00
 ```
-
-**Status:** ✅ Completed
