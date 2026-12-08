@@ -229,7 +229,7 @@ bool("hello")   <span class="com"># True</span></code></pre></div>
     <div class="section-head"><div class="section-num">03</div><div><h2>Input and Output</h2><p class="section-sub">Receiving information and displaying results.</p></div></div>
     <h3><code>print()</code></h3>
     <p><code class="inline-code">print()</code> displays values. It accepts multiple arguments and provides <code class="inline-code">sep</code> (separator) and <code class="inline-code">end</code> (ending) options.</p>
-    <div class="code-wrap"><div class="code-top"><span>Python · print()</span><button class="copy">Copy</button></div><pre><code>print("A", "B", sep="-", end="!\\n")
+    <div class="code-wrap"><div class="code-top"><span>Python · print()</span><button class="copy">Copy</button></div><pre><code>print("A", "B", sep="-", end="!\n")
 <span class="com"># Output: A-B!</span></code></pre></div>
     <h3><code>input()</code></h3>
     <p><code class="inline-code">input()</code> reads a line from the user and returns it as a string. Convert it explicitly when you need a number.</p>
@@ -247,11 +247,11 @@ print(f"Service {service} returned {status}")</code></pre></div>
     <h3>Escape characters</h3>
     <p>A backslash introduces an escape sequence inside an ordinary string.</p>
     <table><thead><tr><th>Sequence</th><th>Meaning</th></tr></thead><tbody>
-      <tr><td><code>\\n</code></td><td>New line</td></tr><tr><td><code>\\t</code></td><td>Horizontal tab</td></tr>
-      <tr><td><code>\\\\</code></td><td>Literal backslash</td></tr><tr><td><code>\\"</code></td><td>Double quote inside a double-quoted string</td></tr>
-      <tr><td><code>\\'</code></td><td>Single quote inside a single-quoted string</td></tr>
+      <tr><td><code>\n</code></td><td>New line</td></tr><tr><td><code>\t</code></td><td>Horizontal tab</td></tr>
+      <tr><td><code>\\</code></td><td>Literal backslash</td></tr><tr><td><code>\"</code></td><td>Double quote inside a double-quoted string</td></tr>
+      <tr><td><code>\'</code></td><td>Single quote inside a single-quoted string</td></tr>
     </tbody></table>
-    <div class="code-wrap"><div class="code-top"><span>Python · escape sequences</span><button class="copy">Copy</button></div><pre><code>print("Path:\\tC:\\\\temp\\\\log.txt\\nStatus: \\"OK\\"")</code></pre></div>
+    <div class="code-wrap"><div class="code-top"><span>Python · escape sequences</span><button class="copy">Copy</button></div><pre><code>print("Path:\tC:\\temp\\log.txt\nStatus: \"OK\"")</code></pre></div>
     <h3>Comments</h3>
     <p>Comments are notes for people reading the code. Python ignores comments during normal execution.</p>
     <div class="code-wrap"><div class="code-top"><span>Python · comments</span><button class="copy">Copy</button></div><pre><code><span class="com"># This is a single-line comment.</span>
@@ -329,7 +329,7 @@ a == c   <span class="com"># True: equal values</span></code></pre></div>
 s2 = "python"
 s3 = """line 1
 line 2"""
-path = r"C:\\new_folder\\notes"</code></pre></div>
+path = r"C:\new_folder\notes"</code></pre></div>
     <div class="callout">A raw string changes how backslashes are interpreted; it is not the same thing as a triple-quoted string. Raw strings are useful for Windows paths and regular-expression patterns.</div>
     <h3>String indexing</h3>
     <p>Indexing retrieves one character. Positions start at <code class="inline-code">0</code> from the left; negative positions count backward from the end.</p>
@@ -354,7 +354,7 @@ word[::-1]  <span class="com"># 'nohtyp'</span></code></pre></div>
       <tr><td>Search and check</td><td><code>.find(sub)</code>, <code>.count(sub)</code>, <code>.startswith(prefix)</code>, <code>.endswith(suffix)</code></td></tr>
       <tr><td>Character checks</td><td><code>.isdigit()</code>, <code>.isalpha()</code></td></tr>
     </tbody></table>
-    <div class="code-wrap"><div class="code-top"><span>Python · string methods</span><button class="copy">Copy</button></div><pre><code>line = "  eth0:UP  \\n"
+    <div class="code-wrap"><div class="code-top"><span>Python · string methods</span><button class="copy">Copy</button></div><pre><code>line = "  eth0:UP  \n"
 clean = line.strip().lower()      <span class="com"># 'eth0:up'</span>
 
 parts = "a,b,c".split(",")        <span class="com"># ['a', 'b', 'c']</span>
