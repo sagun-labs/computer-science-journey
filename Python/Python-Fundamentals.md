@@ -1335,22 +1335,6 @@ This makes it possible to reuse functions from a file without automatically runn
 
 ---
 
-## 🛠️ Chapter 1 · Practice Projects
-
-Apply the concepts from the eight foundational topics by building these three beginner projects.
-
-| # | Project | Main concepts |
-|:---:|---|---|
-| 01 | [Personal Introduction Generator](Python-Fundamentals-Projects.md#01--personal-introduction-generator) | Variables, input, type conversion, f-strings |
-| 02 | [Simple Calculator](Python-Fundamentals-Projects.md#02--simple-calculator) | Numeric data types, input, arithmetic operators |
-| 03 | [Text Analyzer](Python-Fundamentals-Projects.md#03--text-analyzer) | Strings, string methods, indexing, built-in functions |
-
-**Project code and details:** [Chapter 1 — Python Fundamentals Projects](Python-Fundamentals-Projects.md)
-
-> **Build independently:** Try each project yourself before referring to the documented version. The objective is to apply the fundamentals, not simply copy the code.
-
----
-
 ## ✅ Fundamentals checkpoint
 
 You have reached the end of the eight foundational topics.
@@ -1367,6 +1351,99 @@ Before moving on, make sure you can explain these ideas in your own words:
 - [ ] How indentation, blocks, expressions, and statements shape Python code.
 
 > **Keep the goal in mind:** Understanding the fundamentals matters more than memorizing every method or operator. You can always look up a function; the important skill is knowing what problem it helps solve.
+
+---
+
+# 🛠️ Chapter 1 · Practice Projects
+
+> **Purpose:** Apply the concepts from Python Fundamentals by building three small programs.
+
+These projects use variables, data types, input and output, type conversion, operators, strings, indexing, and built-in functions.
+
+## 01 · Personal Introduction Generator
+
+Create a program that collects a few details from the user and displays them as a formatted introduction.
+
+**Concepts practiced:** Variables, data types, `input()`, `int()`, f-strings, and newline formatting.
+
+```python
+print("========== PERSONAL INTRODUCTION GENERATOR ==========")
+
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+fav_lang = input("Enter your favourite programming language: ")
+hobby = input("Enter your hobby: ")
+
+print("\n-------------------- YOUR PROFILE --------------------")
+
+print(
+    f"Name:                       {name}\n"
+    f"Age:                        {age} years\n"
+    f"Favourite Programming Language: {fav_lang}\n"
+    f"Hobby:                      {hobby}"
+)
+
+print("------------------------------------------------------")
+print("Thank you for using the Personal Introduction Generator!")
+```
+
+## 02 · Simple Calculator
+
+Create a program that accepts two numbers and displays the result of four basic arithmetic operations.
+
+**Concepts practiced:** Numeric data types, input, type conversion, arithmetic operators, and f-strings.
+
+```python
+print("=============== SIMPLE CALCULATOR ===============")
+
+num1 = int(input("Enter the first number: "))
+num2 = int(input("Enter the second number: "))
+
+print("\n---------------- CALCULATION RESULTS ----------------")
+
+print(f"Addition:       {num1} + {num2} = {num1 + num2}")
+print(f"Subtraction:    {num1} - {num2} = {num1 - num2}")
+print(f"Multiplication: {num1} * {num2} = {num1 * num2}")
+print(f"Division:       {num1} / {num2} = {num1 / num2}")
+
+print("-----------------------------------------------------")
+print("Thank you for using the Simple Calculator!")
+```
+
+## 03 · Text Analyzer
+
+Create a program that accepts a sentence and displays basic information about the text.
+
+**Concepts practiced:** Strings, `len()`, `split()`, string methods, indexing, and the membership operator.
+
+```python
+print("================ TEXT ANALYZER ================")
+
+sentence = input("Enter a sentence for analysis: ")
+
+print("\n---------------- ANALYSIS RESULTS ----------------")
+
+print("Total characters:", len(sentence))
+print("Total words:", len(sentence.split()))
+print("Uppercase:", sentence.upper())
+print("Lowercase:", sentence.lower())
+print("First character:", sentence[0])
+print("Last character:", sentence[len(sentence) - 1])
+
+print("------------------------------------------------")
+print("Thank you for using the Text Analyzer!")
+```
+
+## Project Checklist
+
+- [ ] Personal Introduction Generator
+- [ ] Simple Calculator
+- [ ] Text Analyzer
+
+**Notes:**
+- The calculator currently accepts integers and does not handle division by zero. Revisit these limitations when you study more Python.
+- The text analyzer expects a non-empty sentence because it accesses the first and last characters.
+- Try writing each program independently before referring to the code.
 
 ---
 
