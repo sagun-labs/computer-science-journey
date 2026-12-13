@@ -1335,6 +1335,22 @@ This makes it possible to reuse functions from a file without automatically runn
 
 ---
 
+## 🛠️ Chapter 1 · Practice Projects
+
+Apply the concepts from the eight foundational topics by building these three beginner projects.
+
+| # | Project | Main concepts |
+|:---:|---|---|
+| 01 | [Personal Introduction Generator](Python-Fundamentals-Projects.md#01--personal-introduction-generator) | Variables, input, type conversion, f-strings |
+| 02 | [Simple Calculator](Python-Fundamentals-Projects.md#02--simple-calculator) | Numeric data types, input, arithmetic operators |
+| 03 | [Text Analyzer](Python-Fundamentals-Projects.md#03--text-analyzer) | Strings, string methods, indexing, built-in functions |
+
+**Project code and details:** [Chapter 1 — Python Fundamentals Projects](Python-Fundamentals-Projects.md)
+
+> **Build independently:** Try each project yourself before referring to the documented version. The objective is to apply the fundamentals, not simply copy the code.
+
+---
+
 ## ✅ Fundamentals checkpoint
 
 You have reached the end of the eight foundational topics.
