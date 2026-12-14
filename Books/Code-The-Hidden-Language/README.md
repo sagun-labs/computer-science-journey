@@ -1,53 +1,70 @@
-# 📘 Code: The Hidden Language of Computer Hardware and Software
+<div align="center">
 
-<p align="center">
-  <strong>Charles Petzold</strong><br>
-  <em>Exploring the ideas and principles behind how computers work.</em>
-</p>
+# 📘 Code
+### The Hidden Language of Computer Hardware and Software
+
+**Charles Petzold**
+
+*From simple communication systems to the ideas that make computers possible.*
+
+![Reading notes](https://img.shields.io/badge/Reading- Chapter%20Notes-2563eb?style=for-the-badge)
+![Focus](https://img.shields.io/badge/Focus-Computer%20Fundamentals-16a34a?style=for-the-badge)
+
+</div>
 
 ---
 
-## 📖 About the Book
+## 📖 About the book
 
-*Code* takes us on a journey from simple forms of communication to the foundations of modern computing. Through clear explanations and practical examples, Charles Petzold shows how individual ideas build upon one another to make computers possible.
+In *Code*, Charles Petzold builds an understanding of computers from the ground up. The book begins with familiar ways people communicate and gradually develops the ideas behind codes, binary representation, logic, and computer hardware.
 
-## 📚 Read the Original Book
+Rather than treating a computer as a mysterious machine, it helps reveal how many small, understandable ideas work together to create something powerful.
 
-Want to read the book yourself? You can access it here:
+## 🎯 What I want to understand
 
-[**Read Code: The Hidden Language of Computer Hardware and Software on Internet Archive**](https://archive.org/details/CharlesPetzoldCodeTheHiddenLanguageOfComputerHardwareAndSoftwareMicrosoftPress2000/page/n35/mode/1up)
+- How information can be represented and communicated.
+- How codes turn messages into patterns a machine can work with.
+- How switches and simple circuits can represent logical states.
+- How basic components combine into larger systems.
+- How hardware and software depend on one another.
 
-## 🎯 Why I'm Reading This
+## 🧠 My note-taking approach
 
-I want to develop a deeper understanding of computer science by exploring:
+> **Understand the idea. Explain it in my own words. Connect it to what I already know.**
 
-- How information can be represented using codes.
-- How simple logical ideas combine to perform complex tasks.
-- The relationship between hardware and software.
-- The fundamental concepts that make computers work.
+- Write concise explanations instead of copying paragraphs.
+- Use examples and diagrams when they make an idea clearer.
+- Keep important definitions and relationships.
+- Revisit and refine notes as understanding improves.
 
-## 🧠 My Learning Approach
-
-These notes are a record of my understanding as I read the book.
-
-- Focus on understanding concepts, not memorising them.
-- Write down important ideas in my own words.
-- Use examples and diagrams whenever they make an idea clearer.
-- Refine the notes as my understanding improves.
-
-## 🗂️ Chapter Notes
+## 🗂️ Chapter notes
 
 | Chapter | Title | Notes |
-|:---:|---|---|
-| 01 | Best Friends | [Read chapter notes](Chapter-01-Best-Friends.md) |
-| 02 | Codes and Combinations | [Read chapter notes](Chapter-02-Codes-and-Combinations.md) |
-| 03 | Braille and Binary Codes | [Read chapter notes](Chapter-03-Braille-and-Binary-Codes.md) |
-| 04 | Anatomy of a Flashlight | [Read chapter notes](Chapter-04-Anatomy-of-a-Flashlight.md) |
+|:--:|---|---|
+| 01 | **Best Friends** | [Explore notes →](Chapter-01-Best-Friends.md) |
+| 02 | **Codes and Combinations** | [Explore notes →](Chapter-02-Codes-and-Combinations.md) |
+| 03 | **Braille and Binary Codes** | [Explore notes →](Chapter-03-Braille-and-Binary-Codes.md) |
+| 04 | **Anatomy of a Flashlight** | [Explore notes →](Chapter-04-Anatomy-of-a-Flashlight.md) |
 
-*More chapters will be added here as they are completed.*
+<details>
+<summary><strong>📚 Reading progress</strong></summary>
+
+Four chapter note files are currently available. More will be added as the reading and note-taking continue.
+
+</details>
+
+## 🔗 Read the book
+
+The original book is available through the Internet Archive:
+
+[**Code: The Hidden Language of Computer Hardware and Software — Internet Archive**](https://archive.org/details/CharlesPetzoldCodeTheHiddenLanguageOfComputerHardwareAndSoftwareMicrosoftPress2000/page/n35/mode/1up)
 
 ---
 
-<p align="center">
-  <sub>Part of my <strong>Computer Science Journey</strong> — learning, documenting, and building one concept at a time.</sub>
-</p>
+<div align="center">
+
+*Part of the Computer Science Journey.*
+
+[← Bookshelf](../README.md) · [← Computer Science Journey](../../README.md)
+
+</div>
