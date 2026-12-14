@@ -30,7 +30,7 @@ I use this repository to keep notes, small programs, experiments, and project wo
 | `Malware-Analysis/` | Safe, defensive malware-analysis learning |
 | `CTFs/` | CTF notes and write-ups |
 | `Labs/` | Hands-on experiments |
-| `Notes/` | General computer science notes, including [Computer Fundamentals](Notes/Computer-Fundamentals/README.md) (9 chapters, 10 Markdown files) |
+| `Notes/` | General computer science notes |
 | `Books/` | Reading notes and references |
 | `Resources/` | Useful learning resources |
 | `Projects/` | Larger projects that span topics |
