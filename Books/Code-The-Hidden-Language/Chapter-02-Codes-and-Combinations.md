@@ -118,23 +118,37 @@ After four choices, you reach a four-signal sequence. The letter at that endpoin
 The diagram below shows how the combinations branch out. Letter labels are included for the standard Morse letters; the remaining four four-signal combinations are used for additional characters in the book's table.
 
 ```text
-                         START
-                       /       \
-                      .         -
-                     /           \
-                    E             T
-                  /   \         /   \
-                 .     -       .     -
-                /       \     /       \
-               I         A   N         M
-              / \       / \ / \       / \
-             .   -     .  - .  -     .   -
-            /     \   /    X    \   /     \
-           S       U R       W   D       K
-          / \     / \ / \   / \ / \     / \
-         .   -   .  - .  - .  - .  -   .   -
-        /     \ /    X    X    X    \ /     \
-       H      V F   [additional four-signal codes]
+START
+├── . → E
+│   ├── . → I
+│   │   ├── . → S
+│   │   │   ├── . → H
+│   │   │   └── - → V
+│   │   └── - → U
+│   │       ├── . → F
+│   │       └── - → [extra]
+│   └── - → A
+│       ├── . → R
+│       │   ├── . → L
+│       │   └── - → [extra]
+│       └── - → W
+│           ├── . → P
+│           └── - → J
+└── - → T
+    ├── . → N
+    │   ├── . → D
+    │   │   ├── . → B
+    │   │   └── - → X
+    │   └── - → K
+    │       ├── . → C
+    │       └── - → Y
+    └── - → M
+        ├── . → G
+        │   ├── . → Z
+        │   └── - → Q
+        └── - → O
+            ├── . → [extra]
+            └── - → [extra]
 ```
 
 *The tree is a way to visualise the choices at each position. Each complete path from the top represents one unique dot-and-dash sequence.*
