@@ -31,7 +31,11 @@ These notes are a record of my understanding as I read the book.
 
 ## 🗂️ Chapter Notes
 
-Chapter notes will be added here as each chapter is completed.
+| Chapter | Title | Notes |
+|:---:|---|---|
+| 01 | Best Friends | [Read chapter notes](Chapter-01-Best-Friends.md) |
+
+*More chapters will be added here as they are completed.*
 
 ---
 
