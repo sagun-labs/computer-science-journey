@@ -1,0 +1,40 @@
+# 📘 Code: The Hidden Language of Computer Hardware and Software
+
+<p align="center">
+  <strong>Charles Petzold</strong><br>
+  <em>Exploring the ideas and principles behind how computers work.</em>
+</p>
+
+---
+
+## 📖 About the Book
+
+*Code* takes us on a journey from simple forms of communication to the foundations of modern computing. Through clear explanations and practical examples, Charles Petzold shows how individual ideas build upon one another to make computers possible.
+
+## 🎯 Why I'm Reading This
+
+I want to develop a deeper understanding of computer science by exploring:
+
+- How information can be represented using codes.
+- How simple logical ideas combine to perform complex tasks.
+- The relationship between hardware and software.
+- The fundamental concepts that make computers work.
+
+## 🧠 My Learning Approach
+
+These notes are a record of my understanding as I read the book.
+
+- Focus on understanding concepts, not memorising them.
+- Write down important ideas in my own words.
+- Use examples and diagrams whenever they make an idea clearer.
+- Refine the notes as my understanding improves.
+
+## 🗂️ Chapter Notes
+
+Chapter notes will be added here as each chapter is completed.
+
+---
+
+<p align="center">
+  <sub>Part of my <strong>Computer Science Journey</strong> — learning, documenting, and building one concept at a time.</sub>
+</p>
