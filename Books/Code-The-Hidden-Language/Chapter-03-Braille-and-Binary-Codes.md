@@ -72,11 +72,9 @@ There are six positions, so the number of possible patterns is:
 2^6 = 64
 ]
 
-<box>
-**One six-dot cell can form 64 different patterns.**
-
-That is because each of its six positions has two possible states.
-</box>
+> **One six-dot cell can form 64 different patterns.**
+>
+> That is because each of its six positions has two possible states.
 
 ### All 64 possible patterns
 
