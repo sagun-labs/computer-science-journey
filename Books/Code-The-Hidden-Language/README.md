@@ -36,6 +36,7 @@ These notes are a record of my understanding as I read the book.
 | 01 | Best Friends | [Read chapter notes](Chapter-01-Best-Friends.md) |
 | 02 | Codes and Combinations | [Read chapter notes](Chapter-02-Codes-and-Combinations.md) |
 | 03 | Braille and Binary Codes | [Read chapter notes](Chapter-03-Braille-and-Binary-Codes.md) |
+| 04 | Anatomy of a Flashlight | [Read chapter notes](Chapter-04-Anatomy-of-a-Flashlight.md) |
 
 *More chapters will be added here as they are completed.*
 
