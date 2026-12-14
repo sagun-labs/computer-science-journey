@@ -34,6 +34,7 @@ These notes are a record of my understanding as I read the book.
 | Chapter | Title | Notes |
 |:---:|---|---|
 | 01 | Best Friends | [Read chapter notes](Chapter-01-Best-Friends.md) |
+| 02 | Codes and Combinations | [Read chapter notes](Chapter-02-Codes-and-Combinations.md) |
 
 *More chapters will be added here as they are completed.*
 
