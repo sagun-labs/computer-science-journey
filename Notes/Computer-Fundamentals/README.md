@@ -1,16 +1,26 @@
+<div align="center">
+
 # 💻 Computer Fundamentals
 
-> A visual, beginner-friendly guide to how computers are built, how they represent information, and how hardware and software work together.
+### Understand how computers work — from physical components to digital information.
 
-Computer Fundamentals introduces the essential ideas behind modern computing. These notes begin with the basic input–process–output model, explore the physical components inside a computer, and then move into binary data, software, operating systems, and firmware.
+A visual, beginner-friendly learning collection covering computer architecture, hardware, binary representation, software, operating systems, and firmware.
 
-## 📚 Contents
+![Collection](https://img.shields.io/badge/Collection-Computer%20Fundamentals-2563eb?style=for-the-badge)
+![Chapters](https://img.shields.io/badge/Chapters-09-16a34a?style=for-the-badge)
+![Format](https://img.shields.io/badge/Format-Visual%20Markdown-64748b?style=for-the-badge)
 
-| # | Chapter | What you'll learn |
-|---|---|---|
+</div>
+
+---
+
+## 🧭 Explore the collection
+
+| # | Chapter | Inside this chapter |
+|:--:|---|---|
 | 01 | [Introduction to Computers](01-Introduction-to-Computers.md) | What computers are, how they work, early computing history, and computer generations |
 | 02 | [Computer Hardware](02-Computer-Hardware.md) | Physical components, hardware categories, and the system unit |
-| 03 | [The Motherboard](03-Motherboard.md) | Motherboard layout, sockets, slots, connectors, firmware chips, and onboard components |
+| 03 | [The Motherboard](03-Motherboard.md) | Board layout, sockets, slots, connectors, firmware chips, and onboard components |
 | 04 | [Processing Components](04-Processing-Components.md) | CPU, GPU, instruction execution, registers, cache, buses, and graphics processing |
 | 05 | [Memory, Storage, Power and Cooling](05-Memory-Storage-Power-and-Cooling.md) | RAM, ROM, storage devices, power supplies, and thermal management |
 | 06 | [Binary and Data Representation](06-Binary-and-Data-Representation.md) | Bits, bytes, binary, character encoding, images, audio, and video |
@@ -18,7 +28,7 @@ Computer Fundamentals introduces the essential ideas behind modern computing. Th
 | 08 | [Operating Systems](08-Operating-Systems.md) | OS responsibilities, interfaces, kernel, shell, drivers, and resource management |
 | 09 | [Firmware](09-Firmware.md) | Firmware, BIOS, UEFI, POST, embedded devices, and firmware security |
 
-## 🧭 Learning path
+## 🔄 How the topics connect
 
 ```mermaid
 flowchart TD
@@ -32,19 +42,62 @@ flowchart TD
     H --> I[Firmware]
 ```
 
-## 🎯 What this collection covers
+## 🎯 What you will learn
 
-- **Computer basics:** the purpose and basic operation of a computer.
-- **Hardware:** the physical parts that make a computer function.
-- **Data representation:** how digital systems represent information using bits.
-- **Software:** the instructions and programs that make hardware useful.
-- **System software:** how operating systems and firmware coordinate computer resources.
+<details open>
+<summary><strong>🖥️ The physical computer</strong></summary>
 
-## 📝 About these notes
+Understand the system unit, motherboard, processor, memory, storage, power delivery, and cooling.
 
-These are learning notes, not a hardware repair manual or a complete engineering reference. Technical details can vary by processor, motherboard, operating system, and device generation. Where a concept has exceptions, the chapter explains the general rule and points out important variations.
+</details>
 
-**Total: 10 Markdown files** — 1 folder README and 9 chapter files.
+<details>
+<summary><strong>🔢 How computers represent information</strong></summary>
+
+Explore bits and bytes, binary numbers, character encoding, and the digital representation of images, audio, and video.
+
+</details>
+
+<details>
+<summary><strong>⚙️ The software layer</strong></summary>
+
+Learn how applications, system software, operating systems, and firmware make computer hardware useful.
+
+</details>
+
+## 📝 How to use these notes
+
+1. Start with Chapter 01 and follow the sequence.
+2. Focus on understanding how each component or concept works.
+3. Use the diagrams and comparison tables to connect ideas.
+4. Revisit earlier chapters when a later topic depends on them.
+
+> These are educational study notes, not a hardware repair manual or a complete engineering reference. Technical details can vary by processor, motherboard, operating system, and device generation.
+
+## 📂 Collection structure
+
+```text
+Computer-Fundamentals/
+├── README.md
+├── 01-Introduction-to-Computers.md
+├── 02-Computer-Hardware.md
+├── 03-Motherboard.md
+├── 04-Processing-Components.md
+├── 05-Memory-Storage-Power-and-Cooling.md
+├── 06-Binary-and-Data-Representation.md
+├── 07-Software.md
+├── 08-Operating-Systems.md
+└── 09-Firmware.md
+```
+
+<sub>**10 Markdown files:** 1 collection README + 9 learning chapters.</sub>
 
 ---
-[← Back to Computer Science Journey](../../README.md)
+
+<div align="center">
+
+*Build a strong foundation. Understand the machine.*
+
+[← Back to Notes](../README.md) · [← Computer Science Journey](../../README.md)
+
+</div>
