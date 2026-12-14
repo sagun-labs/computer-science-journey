@@ -11,6 +11,12 @@
 
 *Code* takes us on a journey from simple forms of communication to the foundations of modern computing. Through clear explanations and practical examples, Charles Petzold shows how individual ideas build upon one another to make computers possible.
 
+## 📚 Read the Original Book
+
+Want to read the book yourself? You can access it here:
+
+[**Read Code: The Hidden Language of Computer Hardware and Software on Internet Archive**](https://archive.org/details/CharlesPetzoldCodeTheHiddenLanguageOfComputerHardwareAndSoftwareMicrosoftPress2000/page/n35/mode/1up)
+
 ## 🎯 Why I'm Reading This
 
 I want to develop a deeper understanding of computer science by exploring:
