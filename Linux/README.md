@@ -13,27 +13,29 @@
 | # | Topic | What you'll explore |
 |---|---|---|
 | 01 | [Introduction to Linux](Introduction-to-Linux.md) | Linux, distributions, the kernel, terminals, shells, and Bash |
+| 02 | [Linux Filesystem Hierarchy](Linux-Filesystem-Hierarchy.md) | The root directory, important system directories, and how Linux organizes its filesystem |
 
 ## Learning roadmap
 
 1. Understanding Linux
-2. Navigating the filesystem
-3. Creating, removing, and managing files
-4. Reading and viewing files
-5. Searching and processing text
-6. Understanding files and directories
-7. Bash configuration and customization
-8. Bash fundamentals
-9. Streams, redirection, and pipes
-10. Permissions and ownership
-11. Package management
-12. Users and groups
-13. Resource monitoring
-14. System logs
-15. Networking fundamentals
-16. Remote management
-17. File transfer
-18. Archiving and compression
+2. Linux filesystem hierarchy
+3. Navigating the filesystem
+4. Creating, removing, and managing files
+5. Reading and viewing files
+6. Searching and processing text
+7. Understanding files and directories
+8. Bash configuration and customization
+9. Bash fundamentals
+10. Streams, redirection, and pipes
+11. Permissions and ownership
+12. Package management
+13. Users and groups
+14. Resource monitoring
+15. System logs
+16. Networking fundamentals
+17. Remote management
+18. File transfer
+19. Archiving and compression
 
 ---
 
