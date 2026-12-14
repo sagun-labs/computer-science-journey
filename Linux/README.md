@@ -14,6 +14,7 @@
 |---|---|---|
 | 01 | [Introduction to Linux](Introduction-to-Linux.md) | Linux, distributions, the kernel, terminals, shells, and Bash |
 | 02 | [Linux Filesystem Hierarchy](Linux-Filesystem-Hierarchy.md) | The root directory, important system directories, and how Linux organizes its filesystem |
+| 03 | [Navigating the Filesystem](Navigating-the-Filesystem.md) | Moving between directories, listing contents, viewing folder structures, and finding files |
 
 ## Learning roadmap
 
