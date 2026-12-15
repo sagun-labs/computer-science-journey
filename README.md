@@ -1,59 +1,135 @@
-# Computer Science Journey
+<div align="center">
 
-A practical learning repository for my computer science studies and long-term exploration of systems and cybersecurity.
+# COMPUTER SCIENCE JOURNEY
 
-I use this repository to keep notes, small programs, experiments, and project work in one place. The material reflects an ongoing learning process; a folder does not necessarily mean I have completed that subject.
+### Learn the fundamentals. Understand how computers work. Build useful things.
 
-## Learning Roadmap
+A personal, continuously growing knowledge base for **computer science, programming, Linux, and cybersecurity** — built through study, experimentation, and documentation.
 
-1. Programming fundamentals — C and Python
-2. Linux and command-line tools
-3. Computer networking
-4. Computer architecture
-5. Operating-system concepts and internals
-6. Defensive security and digital forensics
-7. Reverse engineering and malware analysis
-8. Security labs and CTF practice
+<br>
 
-## Repository Structure
+![Learning](https://img.shields.io/badge/Approach-Learn%20by%20Doing-16a34a?style=for-the-badge)
+![Focus](https://img.shields.io/badge/Focus-Computer%20Science-2563eb?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Work%20in%20Progress-64748b?style=for-the-badge)
 
-| Directory | Purpose |
-|---|---|
-| `C/` | C learning notes and documentation |
-| `Python/` | Python learning notes and documentation |
-| `Linux/` | Linux notes and command-line learning |
-| `Networking/` | Networking concepts and experiments |
-| `Computer-Architecture/` | Computer architecture notes |
-| `Operating-Systems/` | Operating-system study notes |
-| `Windows-Internals/` | Windows internals learning |
-| `Reverse-Engineering/` | Reverse-engineering notes and labs |
-| `Malware-Analysis/` | Safe, defensive malware-analysis learning |
-| `CTFs/` | CTF notes and write-ups |
-| `Labs/` | Hands-on experiments |
-| `Notes/` | General computer science notes |
-| `Books/` | Reading notes and references |
-| `Resources/` | Useful learning resources |
-| `Projects/` | Larger projects that span topics |
-
-## How I Document Work
-
-For each topic or project, I aim to include:
-
-- A short explanation of what it is
-- What I was trying to understand or build
-- The source code, notes, or experiment
-- How to run it, when applicable
-- Limitations, mistakes, and what I learned
-- References used while learning
-
-## Principles
-
-- Learn fundamentals before relying on tools.
-- Prefer small experiments that explain one concept clearly.
-- Keep code and notes organized by subject.
-- Use isolated labs and systems I own or have permission to test.
-- Be honest about what is completed and what is still being learned.
+</div>
 
 ---
 
-This repository is a work in progress. I will update its contents as I learn and build more.
+##  About this repository
+
+This repository documents my journey into the systems and ideas behind modern computing.
+
+It brings together structured notes, programming fundamentals, technical explanations, book notes, and future project work. The goal is not simply to collect commands or code, but to understand **how things work and why they work that way**.
+
+> Learn the foundations. Experiment with the details. Build understanding one step at a time.
+
+##  Explore the repository
+
+| Area | What you'll find |
+|---|---|
+| [**Python**](Python/README.md) | Python fundamentals, examples, and a foundation for scripting and automation. |
+| [**Linux**](Linux/README.md) | Linux concepts, filesystem knowledge, and command-line learning. |
+| [**Computer Fundamentals**](Notes/Computer-Fundamentals/README.md) | Notes on computer hardware, processing, memory, binary data, software, operating systems, and firmware. |
+| [**Bookshelf**](Books/README.md) | Reading notes and concepts explored through computer science books. |
+| [**C**](C/) | Workspace for C programming studies. |
+| [**Assembly**](Assembly/) | Workspace for low-level programming studies. |
+| [**Projects**](Projects/) | A place for practical experiments and projects as they develop. |
+| [**Resources**](Resources/) | Useful references and learning material. |
+
+##  Current learning direction
+
+The journey is centred on understanding computers from the ground up, then applying that knowledge through programming and practical security work.
+
+```mermaid
+flowchart TD
+    A["Computer Science Foundations"] --> B["Programming Fundamentals"]
+    A --> C["Computer Systems"]
+    B --> D["C and Python"]
+    C --> E["Linux and Computer Architecture"]
+    D --> F["Scripting and Automation"]
+    E --> G["Operating Systems and Internals"]
+    F --> H["Networking and Security"]
+    G --> H
+    H --> I["Practical Labs and Projects"]
+```
+
+These are learning directions, not completion claims. Topics and priorities may evolve as the journey progresses.
+
+##  Repository map
+
+```text
+Computer-Science-Journey/
+│
+├── Python/
+│   ├── Introduction-to-Python.md
+│   ├── Python-Fundamentals.md
+│   └── README.md
+│
+├── Linux/
+│   ├── Introduction-to-Linux.md
+│   ├── Linux-Filesystem-Hierarchy.md
+│   ├── Navigating-the-Filesystem.md
+│   └── README.md
+│
+├── Notes/
+│   ├── README.md
+│   └── Computer-Fundamentals/
+│       ├── README.md
+│       └── 01–09 topic notes
+│
+├── Books/
+│   ├── README.md
+│   └── Code-The-Hidden-Language/
+│       ├── README.md
+│       └── Chapter notes
+│
+├── C/
+├── Assembly/
+├── Projects/
+└── Resources/
+```
+
+##  Archived learning areas
+
+Some subject folders have been moved into a separate repository to keep this workspace focused and organised.
+
+**[Explore the folders archive →](https://github.com/sagun-labs/folders.archive)**
+
+The archive currently holds:
+
+- Windows Internals
+- Reverse Engineering
+- Operating Systems
+- Networking
+- Computer Architecture
+- Malware Analysis
+- Labs
+- CTFs
+
+These areas remain part of the broader learning journey; their folders are maintained separately from this repository.
+
+##  How I approach learning
+
+- **Understand before memorising** — focus on concepts and the reasoning behind them.
+- **Build from fundamentals** — develop a strong base before moving to advanced tools.
+- **Learn by experimenting** — use small, practical exercises to test ideas.
+- **Document clearly** — keep notes structured, readable, and useful for future reference.
+- **Practise responsibly** — use safe environments and only test systems I own or have permission to assess.
+- **Be accurate about progress** — work in progress is not presented as completed knowledge.
+
+##  A work in progress
+
+This repository will grow as I study, write notes, and build projects. Some folders are still placeholders, and some subjects are only beginning to take shape.
+
+The aim is steady progress, clear documentation, and a deeper understanding of computer science.
+
+---
+
+<div align="center">
+
+**Understand the machine. Learn the tools. Build with purpose.**
+
+*One concept. One experiment. One project at a time.*
+
+</div>
