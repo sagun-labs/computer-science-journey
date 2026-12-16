@@ -4,7 +4,7 @@
 
 ### Learn the language. Understand the logic. Automate useful tasks.
 
-A focused space for Python fundamentals, clear explanations, and learning documentation.
+A focused space for Python fundamentals, clear explanations, and practical learning.
 
 ![Language](https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Focus](https://img.shields.io/badge/Focus-Fundamentals%20%26%20Automation-16a34a?style=for-the-badge)
@@ -16,10 +16,13 @@ A focused space for Python fundamentals, clear explanations, and learning docume
 
 ## 🚀 Learning materials
 
-| Resource | Description |
-|---|---|
-| [📄 Introduction to Python](Introduction-to-Python.md) | A starting point: what Python is, its characteristics, and development setup |
-| [📘 Python Fundamentals](Python-Fundamentals.md) | Core language concepts, examples, and foundational programming knowledge |
+Follow the chapters in order. Each chapter contains explanations, examples, and practical projects that apply the concepts covered.
+
+| Chapter | Resource | Topics |
+|:---:|---|---|
+| — | [**Introduction to Python**](Introduction-to-Python.md) | Language overview, characteristics, setup, and roadmap |
+| 01 | [**Python Fundamentals**](Python-Fundamentals.md) | Variables, data types, input/output, operators, strings, numbers, built-ins, and syntax |
+| 02 | [**Control Flow**](Control-Flow.md) | Booleans, comparisons, conditions, loops, and loop control |
 
 ## 🧭 Learning direction
 
@@ -27,32 +30,44 @@ The focus is on building a dependable foundation before moving into practical sc
 
 ```mermaid
 flowchart TD
-    A[Python Basics] --> B[Control Flow]
-    B --> C[Data Structures and Functions]
-    C --> D[Modules and File Handling]
-    D --> E[Errors, Debugging and OOP]
-    E --> F[System and File Automation]
-    F --> G[Networking and APIs]
-    G --> H[Security-focused Scripting]
+    A[Python Fundamentals] --> B[Control Flow]
+    B --> C[Data Structures]
+    C --> D[Functions]
+    D --> E[Modules and Packages]
+    E --> F[File Handling]
+    F --> G[Errors and OOP]
+    G --> H[System and File Automation]
+    H --> I[Networking and APIs]
+    I --> J[Security-focused Scripting]
 ```
 
 ## 🎯 Learning principles
 
-- Understand what the code does, not just what to type.
-- Prefer small, readable examples.
-- Practise core concepts before relying on libraries.
-- Learn how to read errors and debug programs.
-- Build toward useful automation with a solid foundation.
+- **Understand the concept:** learn what the code does, not just what to type.
+- **Learn by doing:** practise through examples and small projects.
+- **Build strong foundations:** understand core concepts before relying on libraries.
+- **Debug thoughtfully:** learn to read errors and investigate unexpected behaviour.
+- **Progress gradually:** develop useful scripting and automation skills step by step.
+
+## 📚 Chapter structure
+
+Each chapter is organised to make learning and revision straightforward:
+
+- **Concept explanations** with clear definitions.
+- **Syntax and reference tables** for quick review.
+- **Code examples** with expected output.
+- **Practice projects** to apply the chapter's concepts.
+- **Completion checklist** to review key ideas.
 
 ## 🗃️ Repository note
 
-This folder contains public learning documentation. Project source code and project-specific documentation are maintained separately in a private archive.
+This folder contains public learning documentation. The material is being developed progressively as the learning journey continues.
 
 ---
 
 <div align="center">
 
-*Small concepts. Strong foundations. Useful programs.*
+**Understand the fundamentals. Build the logic. Keep creating.**
 
 [← Back to Computer Science Journey](../README.md)
 
