@@ -26,27 +26,6 @@ New to this section? Follow the notes in order:
 | 04 | [Creating, Removing, and Managing Files](Creating-Removing-and-Managing-Files.md) | Creating directories, handling timestamps, copying, moving, removing, and linking files |
 | 05 | [Reading and Viewing Files](Reading-and-Viewing-Files.md) | Displaying file contents, using pagers, numbering lines, and editing files in the terminal |
 
-## 🗺️ Learning roadmap
-
-The roadmap shows the intended learning sequence. Topics will be documented as they are studied.
-
-```mermaid
-flowchart TD
-    A[Linux Foundations] --> B[Filesystem]
-    B --> C[Navigation]
-    C --> D[File Management]
-    D --> E[Reading and Viewing Files]
-    E --> F[Searching and Text Processing]
-    F --> G[Bash and Shell Customization]
-    G --> H[Streams, Redirection and Pipes]
-    H --> I[Permissions, Users and Groups]
-    I --> J[Packages and Software]
-    J --> K[Processes and Resources]
-    K --> L[Logs and Troubleshooting]
-    L --> M[Networking and Remote Access]
-    M --> N[Transfer, Archives and Compression]
-```
-
 ### Full topic outline
 
 1. Linux foundations
