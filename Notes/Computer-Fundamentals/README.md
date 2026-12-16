@@ -28,20 +28,6 @@ A visual, beginner-friendly learning collection covering computer architecture, 
 | 08 | [Operating Systems](08-Operating-Systems.md) | OS responsibilities, interfaces, kernel, shell, drivers, and resource management |
 | 09 | [Firmware](09-Firmware.md) | Firmware, BIOS, UEFI, POST, embedded devices, and firmware security |
 
-## 🔄 How the topics connect
-
-```mermaid
-flowchart TD
-    A[Introduction to Computers] --> B[Computer Hardware]
-    B --> C[Motherboard]
-    C --> D[Processing Components]
-    D --> E[Memory, Storage, Power and Cooling]
-    E --> F[Binary and Data Representation]
-    F --> G[Software]
-    G --> H[Operating Systems]
-    H --> I[Firmware]
-```
-
 ## 🎯 What you will learn
 
 <details open>
