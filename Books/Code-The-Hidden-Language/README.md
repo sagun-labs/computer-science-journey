@@ -45,11 +45,12 @@ Rather than treating a computer as a mysterious machine, it helps reveal how man
 | 02 | **Codes and Combinations** | [Explore notes →](Chapter-02-Codes-and-Combinations.md) |
 | 03 | **Braille and Binary Codes** | [Explore notes →](Chapter-03-Braille-and-Binary-Codes.md) |
 | 04 | **Anatomy of a Flashlight** | [Explore notes →](Chapter-04-Anatomy-of-a-Flashlight.md) |
+| 05 | **Seeing Around Corners** | [Explore notes →](Chapter-05-Seeing-Around-Corners.md) |
 
 <details>
 <summary><strong>📚 Reading progress</strong></summary>
 
-Four chapter note files are currently available. More will be added as the reading and note-taking continue.
+Five chapter note files are currently available. More will be added as the reading and note-taking continue.
 
 </details>
 
