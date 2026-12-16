@@ -51,19 +51,6 @@ Explore how simple ideas—communication, codes, switches, and logic—build tow
 - **Connect concepts:** notice how one chapter builds on another.
 - **Improve over time:** refine notes as understanding grows.
 
-## 🗺️ Collection structure
-
-```text
-Books/
-├── README.md
-└── Code-The-Hidden-Language/
-    ├── README.md
-    ├── Chapter-01-Best-Friends.md
-    ├── Chapter-02-Codes-and-Combinations.md
-    ├── Chapter-03-Braille-and-Binary-Codes.md
-    └── Chapter-04-Anatomy-of-a-Flashlight.md
-```
-
 ---
 
 <div align="center">
