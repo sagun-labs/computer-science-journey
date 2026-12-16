@@ -24,23 +24,6 @@ Follow the chapters in order. Each chapter contains explanations, examples, and 
 | 01 | [**Python Fundamentals**](Python-Fundamentals.md) | Variables, data types, input/output, operators, strings, numbers, built-ins, and syntax |
 | 02 | [**Control Flow**](Control-Flow.md) | Booleans, comparisons, conditions, loops, and loop control |
 
-## 🧭 Learning direction
-
-The focus is on building a dependable foundation before moving into practical scripting and automation.
-
-```mermaid
-flowchart TD
-    A[Python Fundamentals] --> B[Control Flow]
-    B --> C[Data Structures]
-    C --> D[Functions]
-    D --> E[Modules and Packages]
-    E --> F[File Handling]
-    F --> G[Errors and OOP]
-    G --> H[System and File Automation]
-    H --> I[Networking and APIs]
-    I --> J[Security-focused Scripting]
-```
-
 ## 🎯 Learning principles
 
 - **Understand the concept:** learn what the code does, not just what to type.
