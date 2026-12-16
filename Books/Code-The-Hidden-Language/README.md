@@ -8,7 +8,6 @@
 *From simple communication systems to the ideas that make computers possible.*
 
 ![Reading notes](https://img.shields.io/badge/Reading- Chapter%20Notes-2563eb?style=for-the-badge)
-![Focus](https://img.shields.io/badge/Focus-Computer%20Fundamentals-16a34a?style=for-the-badge)
 
 </div>
 
