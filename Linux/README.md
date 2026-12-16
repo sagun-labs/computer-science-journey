@@ -23,6 +23,7 @@ New to this section? Follow the notes in order:
 | 01 | [Introduction to Linux](Introduction-to-Linux.md) | Linux, distributions, the kernel, terminals, shells, and Bash |
 | 02 | [Linux Filesystem Hierarchy](Linux-Filesystem-Hierarchy.md) | The root directory and the purpose of important system directories |
 | 03 | [Navigating the Filesystem](Navigating-the-Filesystem.md) | Paths, directories, listing contents, and finding your way around |
+| 04 | [Creating, Removing, and Managing Files](Creating-Removing-and-Managing-Files.md) | Creating directories, handling timestamps, copying, moving, removing, and linking files |
 
 ## 🗺️ Learning roadmap
 
@@ -31,17 +32,18 @@ The roadmap shows the intended learning sequence. Topics will be documented as t
 ```mermaid
 flowchart TD
     A[Linux Foundations] --> B[Filesystem]
-    B --> C[Navigation and File Management]
-    C --> D[Reading and Searching Files]
-    D --> E[Text Processing]
-    E --> F[Bash and Shell Customization]
-    F --> G[Streams, Redirection and Pipes]
-    G --> H[Permissions, Users and Groups]
-    H --> I[Packages and Software]
-    I --> J[Processes and Resources]
-    J --> K[Logs and Troubleshooting]
-    K --> L[Networking and Remote Access]
-    L --> M[Transfer, Archives and Compression]
+    B --> C[Navigation]
+    C --> D[File Management]
+    D --> E[Reading and Searching Files]
+    E --> F[Text Processing]
+    F --> G[Bash and Shell Customization]
+    G --> H[Streams, Redirection and Pipes]
+    H --> I[Permissions, Users and Groups]
+    I --> J[Packages and Software]
+    J --> K[Processes and Resources]
+    K --> L[Logs and Troubleshooting]
+    L --> M[Networking and Remote Access]
+    M --> N[Transfer, Archives and Compression]
 ```
 
 ### Full topic outline
@@ -83,7 +85,8 @@ Linux/
 ├── README.md
 ├── Introduction-to-Linux.md
 ├── Linux-Filesystem-Hierarchy.md
-└── Navigating-the-Filesystem.md
+├── Navigating-the-Filesystem.md
+└── Creating-Removing-and-Managing-Files.md
 ```
 
 ---
