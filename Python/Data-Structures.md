@@ -173,6 +173,7 @@ List methods let you add, remove, search, and rearrange elements.
 | sort(key=None, reverse=False) | Sorts the list in place |
 | reverse() | Reverses the list in place |
 | copy() | Returns a shallow copy |
+| fromkeys(iterable, value=None) | Creates a dictionary with keys from an iterable and a shared initial value |
 
 ### Adding elements
 
@@ -649,6 +650,36 @@ print(removed_role)
 ~~~
 
 popitem() follows last-in, first-out (LIFO) order because dictionaries preserve insertion order.
+
+### Creating dictionaries with fromkeys()
+
+`dict.fromkeys(iterable, value)` creates a dictionary using each item in the iterable as a key. Every key receives the supplied value (or `None` if no value is supplied).
+
+~~~python
+permissions = dict.fromkeys(["read", "write", "execute"], False)
+print(permissions)
+# {'read': False, 'write': False, 'execute': False}
+~~~
+
+**Watch out when the value is mutable.** All keys initially refer to the same object, so changing that object through one key affects what you see through the others.
+
+~~~python
+settings = dict.fromkeys(["user1", "user2"], [])
+settings["user1"].append("dark-mode")
+
+print(settings)
+# Both keys show ['dark-mode']
+~~~
+
+When each key needs its own list (or another independent mutable object), use a dictionary comprehension:
+
+~~~python
+settings = {user: [] for user in ["user1", "user2"]}
+settings["user1"].append("dark-mode")
+
+print(settings)
+# {'user1': ['dark-mode'], 'user2': []}
+~~~
 
 ---
 
