@@ -75,7 +75,7 @@ A **list** is an ordered, mutable sequence that can contain elements of differen
 
 Lists are written using square brackets.
 
-```python
+~~~python
 numbers = [10, 20, 30, 40]
 mixed = ["node", 42, True, 3.14]
 empty = []
@@ -86,15 +86,15 @@ print(empty)
 
 letters = list("code")
 print(letters)
-```
+~~~
 
 **Output**
-```text
+~~~text
 [10, 20, 30, 40]
 ['node', 42, True, 3.14]
 []
 ['c', 'o', 'd', 'e']
-```
+~~~
 
 ---
 
@@ -107,20 +107,20 @@ Negative indexes count from the end:
 - **-1** → last element
 - **-2** → second-to-last element
 
-```text
+~~~text
 List:       [22, 80, 443, 8080]
 Index:        0   1   2    3
 Negative:    -4  -3  -2   -1
-```
+~~~
 
-```python
+~~~python
 ports = [22, 80, 443, 8080]
 
 print(ports[0])   # 22
 print(ports[2])   # 443
 print(ports[-1])  # 8080
 print(ports[-2])  # 443
-```
+~~~
 
 Accessing an index outside the valid range raises an **IndexError**.
 
@@ -130,9 +130,9 @@ Accessing an index outside the valid range raises an **IndexError**.
 
 **Slicing** extracts part of a sequence and returns a new list.
 
-```python
+~~~python
 sequence[start:stop:step]
-```
+~~~
 
 | Part | Meaning |
 |---|---|
@@ -142,7 +142,7 @@ sequence[start:stop:step]
 
 Defaults are start = 0, stop = len(sequence), and step = 1.
 
-```python
+~~~python
 data = [0, 1, 2, 3, 4, 5, 6]
 
 print(data[1:4])   # [1, 2, 3]
@@ -150,7 +150,7 @@ print(data[:3])    # [0, 1, 2]
 print(data[3:])    # [3, 4, 5, 6]
 print(data[::2])   # [0, 2, 4, 6]
 print(data[::-1])  # [6, 5, 4, 3, 2, 1, 0]
-```
+~~~
 
 **Remember:** The stop position is excluded. A slice creates a new list, but it is a shallow copy: nested objects inside it are still shared with the original list.
 
@@ -176,7 +176,7 @@ List methods let you add, remove, search, and rearrange elements.
 
 ### Adding elements
 
-```python
+~~~python
 tasks = ["scan", "report"]
 
 tasks.append("review")
@@ -184,13 +184,13 @@ tasks.extend(["document", "verify"])
 tasks.insert(1, "inspect")
 
 print(tasks)
-```
+~~~
 
 append() adds one object. extend() iterates over another iterable and adds its elements individually.
 
 ### Removing, searching, and counting
 
-```python
+~~~python
 tasks = ["scan", "report", "review", "report"]
 
 tasks.remove("report")
@@ -203,11 +203,11 @@ ports = [22, 80, 443, 80, 8080]
 print(ports.index(443))  # 2
 print(ports.count(80))   # 2
 print(443 in ports)      # True
-```
+~~~
 
 ### Sorting and reversing
 
-```python
+~~~python
 numbers = [40, 10, 30, 20]
 
 numbers.sort()
@@ -218,7 +218,7 @@ print(numbers)  # [40, 30, 20, 10]
 
 numbers.reverse()
 print(numbers)  # [10, 20, 30, 40]
-```
+~~~
 
 > **Important:** append(), sort(), and reverse() modify the original list. They generally return None. Use sorted(iterable) when you want a new sorted list without changing the original.
 
@@ -241,7 +241,7 @@ Lists are mutable, so you can change an element or replace a slice in place.
 
 ## Updating an element and a slice
 
-```python
+~~~python
 hosts = ["10.0.0.1", "10.0.0.2", "10.0.0.3"]
 hosts[1] = "10.0.0.99"
 print(hosts)
@@ -249,7 +249,7 @@ print(hosts)
 numbers = [10, 20, 30, 40]
 numbers[1:3] = [200, 300, 400]
 print(numbers)  # [10, 200, 300, 400, 40]
-```
+~~~
 
 Slice assignment can replace several elements with a different number of elements.
 
@@ -257,7 +257,7 @@ Slice assignment can replace several elements with a different number of element
 
 Assigning one list variable to another does not create a copy.
 
-```python
+~~~python
 a = [10, 20, 30]
 b = a
 
@@ -265,7 +265,7 @@ b.append(40)
 
 print(a)  # [10, 20, 30, 40]
 print(b)  # [10, 20, 30, 40]
-```
+~~~
 
 Both names refer to the **same list object**. A change through either name is visible through the other.
 
@@ -273,7 +273,7 @@ Both names refer to the **same list object**. A change through either name is vi
 
 Use copy() or slicing to create a separate outer list.
 
-```python
+~~~python
 a = [10, 20, 30]
 
 b = a.copy()
@@ -283,7 +283,7 @@ b.append(40)
 
 print(a)  # [10, 20, 30]
 print(b)  # [10, 20, 30, 40]
-```
+~~~
 
 A shallow copy duplicates the outer collection, not nested objects. For independent copies of nested structures, Python also provides copy.deepcopy().
 
@@ -293,7 +293,7 @@ A shallow copy duplicates the outer collection, not nested objects. For independ
 
 A **nested list** is a list that contains other lists. It is useful for representing tables, grids, and matrices.
 
-```python
+~~~python
 matrix = [
     [1, 2, 3],
     [4, 5, 6],
@@ -302,7 +302,7 @@ matrix = [
 
 print(matrix[1])     # [4, 5, 6]
 print(matrix[1][2])  # 6
-```
+~~~
 
 The first index selects the row; the second selects an element within that row.
 
@@ -312,23 +312,23 @@ Be careful with repetition when creating nested lists.
 
 **Problematic approach:**
 
-```python
+~~~python
 grid = [[0] * 3] * 3
 
 grid[0][0] = 1
 print(grid)  # Every row appears changed
-```
+~~~
 
 All rows refer to the same inner list.
 
 **Correct approach — use a list comprehension:**
 
-```python
+~~~python
 grid = [[0 for _ in range(3)] for _ in range(3)]
 
 grid[0][0] = 1
 print(grid)  # [[1, 0, 0], [0, 0, 0], [0, 0, 0]]
-```
+~~~
 
 Each row is now an independent list.
 
@@ -347,30 +347,30 @@ A **tuple** is an ordered, immutable sequence.
 
 Tuples use parentheses or comma-separated values.
 
-```python
+~~~python
 coordinates = (17.3850, 78.4867)
 record = ("server-01", 8080, True)
 empty = ()
 
 print(coordinates)
 print(record)
-```
+~~~
 
 A single-element tuple requires a trailing comma:
 
-```python
+~~~python
 single = ("only_one",)
 not_a_tuple = ("only_one")
 
 print(type(single))       # <class 'tuple'>
 print(type(not_a_tuple))  # <class 'str'>
-```
+~~~
 
 ## Tuple indexing and unpacking
 
 Tuples support indexing and slicing like lists.
 
-```python
+~~~python
 coordinates = (17.3850, 78.4867)
 
 print(coordinates[0])
@@ -380,17 +380,17 @@ latitude, longitude = coordinates
 
 print(latitude)
 print(longitude)
-```
+~~~
 
 Unpacking assigns elements to corresponding variables. The number of target variables must match unless extended unpacking is used.
 
-```python
+~~~python
 first, *middle, last = (10, 20, 30, 40, 50)
 
 print(first)   # 10
 print(middle)  # [20, 30, 40]
 print(last)    # 50
-```
+~~~
 
 ---
 
@@ -405,14 +405,14 @@ Tuples have only two built-in methods:
 | count(x) | Returns the number of occurrences |
 | index(x) | Returns the index of the first occurrence |
 
-```python
+~~~python
 t = (1, 2, 2, 3)
 
 print(t.count(2))  # 2
 print(t.index(3))  # 3
 print(2 in t)      # True
 print(t[1:3])      # (2, 2)
-```
+~~~
 
 > **Important:** A tuple is immutable, but it can contain a mutable object such as a list. The tuple's references cannot be replaced, but the nested list may still change. A tuple is hashable only if all its elements are hashable.
 
@@ -431,7 +431,7 @@ A **set** is a mutable collection of unique, hashable elements.
 
 Sets with elements use curly braces. Use set() for an empty set because {} creates an empty dictionary.
 
-```python
+~~~python
 open_ports = {22, 80, 443, 80}
 empty_set = set()
 
@@ -440,18 +440,18 @@ print(empty_set)   # set()
 
 letters = set("mississippi")
 print(letters)     # Unique characters; order is not guaranteed
-```
+~~~
 
 ### Membership testing
 
 Set membership is typically O(1) on average, making sets useful for checking whether an element exists.
 
-```python
+~~~python
 allowed_users = {"alice", "bob", "charlie"}
 
 print("alice" in allowed_users)  # True
 print("david" in allowed_users)  # False
-```
+~~~
 
 ---
 
@@ -459,10 +459,10 @@ print("david" in allowed_users)  # False
 
 Sets support mathematical operations that compare two collections.
 
-```python
+~~~python
 a = {1, 2, 3, 4}
 b = {3, 4, 5, 6}
-```
+~~~
 
 | Operation | Operator | Meaning | Result |
 |---|:---:|---|---|
@@ -471,12 +471,12 @@ b = {3, 4, 5, 6}
 | Difference | - | Left set but not right | {1, 2} |
 | Symmetric difference | ^ | In either set, but not both | {1, 2, 5, 6} |
 
-```python
+~~~python
 print(a | b)  # Union
 print(a & b)  # Intersection
 print(a - b)  # Difference
 print(a ^ b)  # Symmetric difference
-```
+~~~
 
 Equivalent methods include union(), intersection(), difference(), and symmetric_difference().
 
@@ -496,7 +496,7 @@ Equivalent methods include union(), intersection(), difference(), and symmetric_
 | issuperset(other) | Checks whether every element of other is in this set |
 | isdisjoint(other) | Checks whether there are no common elements |
 
-```python
+~~~python
 members = {"alice", "bob"}
 
 members.add("charlie")
@@ -506,7 +506,7 @@ members.discard("unknown")  # No error
 members.remove("bob")
 
 print(members)
-```
+~~~
 
 **Important:** pop() does not remove a predictable first or last element. Its choice is arbitrary. Do not use it when a particular element must be removed.
 
@@ -523,7 +523,7 @@ A **dictionary** stores data as key-value pairs. Each key maps to a value, so in
 
 ## Creating dictionaries
 
-```python
+~~~python
 host = {
     "hostname": "srv-01",
     "ip": "10.10.1.5",
@@ -532,25 +532,25 @@ host = {
 
 print(host)
 print(host["hostname"])
-```
+~~~
 
 An empty dictionary can be created using {} or dict().
 
-```python
+~~~python
 empty_dict = {}
 another_empty_dict = dict()
-```
+~~~
 
 ### Accessing values
 
 Use the key inside square brackets. If the key does not exist, bracket access raises KeyError. Use get() when a missing key should return a default value instead.
 
-```python
+~~~python
 host = {"hostname": "srv-01", "ip": "10.10.1.5"}
 
 print(host["ip"])
 print(host.get("location", "Unknown"))
-```
+~~~
 
 ---
 
@@ -565,7 +565,7 @@ Dictionaries provide methods for viewing their keys, values, and key-value pairs
 | items() | A dynamic view of (key, value) pairs |
 | get(key, default) | The value, or a default if missing |
 
-```python
+~~~python
 host = {
     "hostname": "srv-01",
     "ip": "10.10.1.5",
@@ -576,16 +576,16 @@ print(host.keys())
 print(host.values())
 print(host.items())
 print(host.get("location", "Unknown"))
-```
+~~~
 
 ### Iterating through key-value pairs
 
 Use items() to access both the key and its value:
 
-```python
+~~~python
 for key, value in host.items():
     print(f"{key}: {value}")
-```
+~~~
 
 These are dynamic views, not independent lists. They reflect changes made to the dictionary.
 
@@ -603,7 +603,7 @@ These are dynamic views, not independent lists. They reflect changes made to the
 | clear() | Removes all items |
 | copy() | Returns a shallow copy |
 
-```python
+~~~python
 user = {"name": "alice", "role": "guest"}
 
 print(user.get("email", "Not provided"))
@@ -615,7 +615,7 @@ removed_role = user.pop("role")
 
 print(user)
 print(removed_role)
-```
+~~~
 
 popitem() follows last-in, first-out (LIFO) order because dictionaries preserve insertion order.
 
@@ -625,7 +625,7 @@ popitem() follows last-in, first-out (LIFO) order because dictionaries preserve 
 
 Dictionary values can be changed, and new key-value pairs can be added using assignment.
 
-```python
+~~~python
 user = {
     "name": "alice",
     "role": "guest"
@@ -639,7 +639,7 @@ removed = user.pop("uid", None)
 
 print(user)
 print(removed)
-```
+~~~
 
 | Operation | Syntax |
 |---|---|
@@ -657,7 +657,7 @@ del raises KeyError if the key is missing. pop(key, default) can avoid that erro
 
 A **nested dictionary** is a dictionary containing other dictionaries. It is useful for structured records, configuration data, and JSON-like information.
 
-```python
+~~~python
 inventory = {
     "SKU-101": {
         "name": "USB-C Cable",
@@ -672,7 +672,7 @@ inventory = {
 }
 
 print(inventory["SKU-102"]["quantity"])  # 8
-```
+~~~
 
 The first key selects an item record; the second accesses a field inside that record. Nested structures can combine dictionaries, lists, tuples, and sets where appropriate.
 
@@ -684,21 +684,21 @@ The first key selects an item record; the second accesses a field inside that re
 
 ### Lists and tuples
 
-```python
+~~~python
 names = ["alpha", "beta", "gamma"]
 
 for name in names:
     print(name)
-```
+~~~
 
 ### Sets
 
-```python
+~~~python
 unique_ports = {22, 80, 443}
 
 for port in unique_ports:
     print(port)
-```
+~~~
 
 The iteration order of a set is not guaranteed.
 
@@ -706,7 +706,7 @@ The iteration order of a set is not guaranteed.
 
 A dictionary iterates over its keys by default.
 
-```python
+~~~python
 host = {"hostname": "srv-01", "ip": "10.10.1.5"}
 
 for key in host:
@@ -714,37 +714,37 @@ for key in host:
 
 for key, value in host.items():
     print(f"{key}: {value}")
-```
+~~~
 
 ### Using enumerate()
 
 Use enumerate() when you need both the index and the value.
 
-```python
+~~~python
 names = ["alpha", "beta", "gamma"]
 
 for index, name in enumerate(names, start=1):
     print(f"{index}. {name}")
-```
+~~~
 
 **Output**
-```text
+~~~text
 1. alpha
 2. beta
 3. gamma
-```
+~~~
 
 ### Using zip()
 
 Use zip() to iterate through multiple iterables in parallel, pairing elements by position.
 
-```python
+~~~python
 names = ["Alice", "Bob", "Charlie"]
 roles = ["Admin", "Editor", "Viewer"]
 
 for name, role in zip(names, roles):
     print(f"{name}: {role}")
-```
+~~~
 
 By default, zip() stops when the shortest iterable is exhausted. itertools.zip_longest() is available when iteration should continue until the longest iterable is exhausted.
 
@@ -758,12 +758,12 @@ By default, zip() stops when the shortest iterable is exhausted. itertools.zip_l
 
 Mutable objects can be modified in place. Common examples are list, dict, and set.
 
-```python
+~~~python
 numbers = [10, 20]
 numbers.append(30)
 
 print(numbers)  # [10, 20, 30]
-```
+~~~
 
 ## Immutable objects
 
@@ -771,25 +771,25 @@ Immutable objects cannot be changed in place. An operation that appears to modif
 
 Common examples are int, float, bool, str, tuple (the tuple structure itself), and frozenset.
 
-```python
+~~~python
 message = "Hello"
 message = message + " Python"
 
 print(message)  # Hello Python
-```
+~~~
 
 The original string was not modified. The name message was rebound to the resulting string.
 
 ## Mutability and assignment
 
-```python
+~~~python
 a = [1, 2]
 b = a
 
 b.append(3)
 
 print(a)  # [1, 2, 3]
-```
+~~~
 
 Both names refer to the same mutable object. Assignment does not automatically create a copy.
 
@@ -807,7 +807,7 @@ A **hashable** object has a hash value that remains stable during its lifetime a
 | dict | No |
 | set | No |
 
-```python
+~~~python
 valid = {
     "hostname": "srv-01",
     8080: "port",
@@ -817,7 +817,7 @@ valid = {
 # Invalid examples:
 # {[1, 2]: "value"}  # Lists are unhashable
 # {{1, 2}: "value"}  # Sets are unhashable
-```
+~~~
 
 > **Important distinction:** Immutable does not automatically mean hashable. A tuple containing a list is immutable as a tuple, but it is not hashable because the list inside it is unhashable.
 
@@ -837,7 +837,7 @@ Choose a data structure based on how the data will be used.
 
 ### Quick decision guide
 
-```text
+~~~text
 Need key-value pairs?
        |
       Yes ------> Dictionary
@@ -855,7 +855,7 @@ Need to modify the sequence?
       Yes ------> List
        |
        No ------> Tuple
-```
+~~~
 
 ### Typical complexity comparison
 
@@ -897,7 +897,7 @@ These are typical complexities, not guarantees for every situation. A tuple supp
 
 **Concepts:** Dictionaries, input, strings, loops, and conditional statements.
 
-```python
+~~~python
 contacts = {}
 
 while True:
@@ -941,7 +941,7 @@ while True:
 
     else:
         print("Invalid option. Try again.")
-```
+~~~
 
 **Data structure:** A dictionary stores each contact's name as the key and phone number as the value.
 
@@ -962,7 +962,7 @@ while True:
 
 **Concepts:** Dictionaries, lists, loops, numeric conversion, and conditional statements.
 
-```python
+~~~python
 students = {}
 
 while True:
@@ -1030,7 +1030,7 @@ while True:
 
     else:
         print("Invalid option. Try again.")
-```
+~~~
 
 **Data structure:**
 
@@ -1056,7 +1056,7 @@ while True:
 
 **Concepts:** Dictionaries, nested dictionaries, loops, numeric conversion, and conditional statements.
 
-```python
+~~~python
 inventory = {}
 
 while True:
@@ -1128,7 +1128,7 @@ while True:
 
     else:
         print("Invalid option. Try again.")
-```
+~~~
 
 **Data structure:** A dictionary stores products using product codes as keys. Each product has a nested dictionary containing its name, quantity, and price.
 
