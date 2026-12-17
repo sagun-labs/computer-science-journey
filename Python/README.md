@@ -23,6 +23,7 @@ Follow the chapters in order. Each chapter contains explanations, examples, and 
 | — | [**Introduction to Python**](Introduction-to-Python.md) | Language overview, characteristics, setup, and roadmap |
 | 01 | [**Python Fundamentals**](Python-Fundamentals.md) | Variables, data types, input/output, operators, strings, numbers, built-ins, and syntax |
 | 02 | [**Control Flow**](Control-Flow.md) | Booleans, comparisons, conditions, loops, and loop control |
+| 03 | [**Python Data Structures**](Data-Structures.md) | Lists, tuples, sets, dictionaries, iteration, mutability, and hashability |
 
 ## 🎯 Learning principles
 
