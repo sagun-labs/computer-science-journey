@@ -889,553 +889,258 @@ These are typical complexities, not guarantees for every situation. A tuple supp
 
 # 🛠️ Chapter 3 · Practice Projects
 
-> **Purpose:** Apply lists, tuples, sets, and dictionaries to programs that manage structured information.
+> **Purpose:** Practise lists, tuples, sets, and dictionaries using beginner-friendly programs. These examples use only concepts introduced up to this chapter. They do not use the def keyword, because functions belong to Chapter 4.
 
 ## 01 · Contact Book
 
-**Goal:** Build a contact manager that can add, search, update, delete, and display contacts.
+**Goal:** Store contacts, search for a contact, and display all saved contacts.
 
-**Concepts:** Dictionaries, nested dictionaries, list comprehensions, string methods, sorting, and iteration.
+**Concepts:** Dictionaries, input, strings, loops, and conditional statements.
 
-```python
+\`\`\`python
 contacts = {}
 
+while True:
+    print("\\n--- Contact Book ---")
+    print("1. Add Contact")
+    print("2. Search Contact")
+    print("3. Display All Contacts")
+    print("4. Exit")
 
-def add_contact():
-    name = input("Name: ").strip()
+    choice = input("Choose an option: ")
 
-    if not name:
-        print("Name cannot be empty.")
-        return
+    if choice == "1":
+        name = input("Enter name: ").strip()
+        phone = input("Enter phone number: ").strip()
 
-    key = name.casefold()
-
-    if key in contacts:
-        print(f"Contact '{name}' already exists.")
-        return
-
-    phone = input("Phone: ").strip()
-    email = input("Email: ").strip()
-    tag = input("Tag (work/family/friend): ").strip().lower()
-
-    contacts[key] = {
-        "name": name,
-        "phone": phone,
-        "email": email,
-        "tag": tag
-    }
-
-    print(f"Added {name}.")
-
-
-def search_contact():
-    query = input("Search by name or tag: ").strip().casefold()
-
-    if not query:
-        print("Enter a name or tag to search.")
-        return
-
-    matches = [
-        info for key, info in contacts.items()
-        if query in key or query == info["tag"].casefold()
-    ]
-
-    if not matches:
-        print("No matching contacts found.")
-        return
-
-    for info in matches:
-        print(
-            f"- {info['name']} | {info['phone']} | "
-            f"{info['email']} [{info['tag']}]"
-        )
-
-
-def update_contact():
-    key = input("Contact name to update: ").strip().casefold()
-
-    if key not in contacts:
-        print("Contact not found.")
-        return
-
-    info = contacts[key]
-    print("Leave a field blank to keep its current value.")
-
-    phone = input(f"Phone ({info['phone']}): ").strip()
-    email = input(f"Email ({info['email']}): ").strip()
-    tag = input(f"Tag ({info['tag']}): ").strip().lower()
-
-    if phone:
-        info["phone"] = phone
-    if email:
-        info["email"] = email
-    if tag:
-        info["tag"] = tag
-
-    print(f"Updated {info['name']}.")
-
-
-def delete_contact():
-    key = input("Contact name to delete: ").strip().casefold()
-    removed = contacts.pop(key, None)
-
-    if removed is not None:
-        print(f"Deleted {removed['name']}.")
-    else:
-        print("Contact not found.")
-
-
-def list_contacts():
-    if not contacts:
-        print("Contact book is empty.")
-        return
-
-    ordered = sorted(
-        contacts.values(),
-        key=lambda info: info["name"].casefold()
-    )
-
-    for index, info in enumerate(ordered, start=1):
-        print(
-            f"{index}. {info['name']} | {info['phone']} | "
-            f"{info['email']} [{info['tag']}]"
-        )
-
-
-def main():
-    menu = {
-        "1": ("Add Contact", add_contact),
-        "2": ("Search Contact", search_contact),
-        "3": ("Update Contact", update_contact),
-        "4": ("Delete Contact", delete_contact),
-        "5": ("List All Contacts", list_contacts)
-    }
-
-    while True:
-        print("\n--- Contact Book ---")
-
-        for key, (label, _) in menu.items():
-            print(f"{key}. {label}")
-
-        print("6. Exit")
-        choice = input("Choose: ").strip()
-
-        if choice == "6":
-            print("Exiting Contact Book.")
-            break
-
-        action = menu.get(choice)
-
-        if action:
-            action[1]()
+        if name and phone:
+            contacts[name] = phone
+            print("Contact saved.")
         else:
-            print("Invalid choice.")
+            print("Name and phone number cannot be empty.")
 
+    elif choice == "2":
+        name = input("Enter the name to search: ").strip()
 
-if __name__ == "__main__":
-    main()
-```
+        if name in contacts:
+            print("Name:", name)
+            print("Phone:", contacts[name])
+        else:
+            print("Contact not found.")
 
-**Data organization:** The outer dictionary uses a normalized name as its key. Each value is a nested dictionary containing the contact's details.
+    elif choice == "3":
+        if not contacts:
+            print("No contacts saved.")
+        else:
+            for name, phone in contacts.items():
+                print(name, ":", phone)
+
+    elif choice == "4":
+        print("Exiting Contact Book.")
+        break
+
+    else:
+        print("Invalid option. Try again.")
+\`\`\`
+
+**Data structure:** A dictionary stores each contact's name as the key and phone number as the value.
 
 **Checklist**
 
 - [ ] Add a contact.
-- [ ] Search by part of a name or by tag.
-- [ ] Update contact information.
-- [ ] Delete a contact safely.
-- [ ] Display contacts alphabetically.
+- [ ] Search for a contact by name.
+- [ ] Display all contacts.
+- [ ] Prevent empty names and phone numbers.
 
-**Limitation:** Contacts are stored in memory and disappear when the program exits. File handling will let you preserve them in a later chapter.
+**Limitation:** Contacts disappear when the program exits. File handling will let you save them permanently in a later chapter.
 
 ---
 
 ## 02 · Student Management System
 
-**Goal:** Manage student records, enroll students in courses, record marks, calculate averages, assign grades, and filter students.
+**Goal:** Store student details, record marks, and display each student's average.
 
-**Concepts:** Dictionaries, nested data, sets, lists, loops, sorting, and functions.
+**Concepts:** Dictionaries, lists, loops, numeric conversion, and conditional statements.
 
-```python
+\`\`\`python
 students = {}
 
+while True:
+    print("\\n--- Student Management System ---")
+    print("1. Add Student")
+    print("2. Add Marks")
+    print("3. Display Students")
+    print("4. Exit")
 
-def enroll_student():
-    roll = input("Roll No: ").strip().upper()
+    choice = input("Choose an option: ")
 
-    if not roll:
-        print("Roll No cannot be empty.")
-        return
+    if choice == "1":
+        roll_number = input("Enter roll number: ").strip()
 
-    if roll in students:
-        print(f"Student {roll} is already enrolled.")
-        return
-
-    name = input("Student Name: ").strip()
-
-    if not name:
-        print("Student name cannot be empty.")
-        return
-
-    raw_courses = input("Courses (comma-separated): ").strip()
-    courses = {
-        course.strip()
-        for course in raw_courses.split(",")
-        if course.strip()
-    }
-
-    students[roll] = {
-        "name": name,
-        "courses": courses,
-        "marks": []
-    }
-
-    print(f"Enrolled {name} ({roll}).")
-
-
-def add_marks():
-    roll = input("Roll No: ").strip().upper()
-
-    if roll not in students:
-        print("Student not found.")
-        return
-
-    raw = input("Enter marks (space-separated, e.g. 85 90 78): ").strip()
-
-    if not raw:
-        print("Enter at least one mark.")
-        return
-
-    try:
-        new_marks = [float(value) for value in raw.split()]
-    except ValueError:
-        print("Invalid number entered.")
-        return
-
-    if any(mark < 0 or mark > 100 for mark in new_marks):
-        print("Marks must be between 0 and 100.")
-        return
-
-    students[roll]["marks"].extend(new_marks)
-    print(f"Added {len(new_marks)} mark(s) for {students[roll]['name']}.")
-
-
-def compute_average(marks):
-    return sum(marks) / len(marks) if marks else 0.0
-
-
-def compute_grade(average):
-    if average >= 90:
-        return "A+"
-    if average >= 80:
-        return "A"
-    if average >= 70:
-        return "B"
-    if average >= 60:
-        return "C"
-    if average >= 40:
-        return "D"
-    return "F"
-
-
-def filter_above_threshold():
-    try:
-        threshold = float(input("Minimum average threshold: ").strip())
-    except ValueError:
-        print("Invalid threshold.")
-        return
-
-    if not 0 <= threshold <= 100:
-        print("Threshold must be between 0 and 100.")
-        return
-
-    found = False
-
-    for roll, info in students.items():
-        marks = info["marks"]
-
-        if marks:
-            average = compute_average(marks)
-
-            if average >= threshold:
-                print(
-                    f"- {roll} | {info['name']} | "
-                    f"Average: {average:.2f} ({compute_grade(average)})"
-                )
-                found = True
-
-    if not found:
-        print("No students meet that threshold.")
-
-
-def print_summary():
-    if not students:
-        print("No students enrolled.")
-        return
-
-    for roll, info in sorted(students.items()):
-        marks = info["marks"]
-        average = compute_average(marks)
-        grade = compute_grade(average) if marks else "N/A"
-        courses = ", ".join(sorted(info["courses"])) or "None"
-
-        print(
-            f"{roll} | {info['name']} | Courses: [{courses}] | "
-            f"Average: {average:.2f} | Grade: {grade}"
-        )
-
-
-def main():
-    while True:
-        print("\n--- Student Management System ---")
-        print("1. Enroll Student")
-        print("2. Add Marks")
-        print("3. Filter by Average Threshold")
-        print("4. Print Summary")
-        print("5. Exit")
-
-        choice = input("Choose: ").strip()
-
-        if choice == "1":
-            enroll_student()
-        elif choice == "2":
-            add_marks()
-        elif choice == "3":
-            filter_above_threshold()
-        elif choice == "4":
-            print_summary()
-        elif choice == "5":
-            print("Exiting Student Management System.")
-            break
+        if roll_number in students:
+            print("This roll number already exists.")
+        elif not roll_number:
+            print("Roll number cannot be empty.")
         else:
-            print("Invalid choice.")
+            name = input("Enter student name: ").strip()
 
+            if name:
+                students[roll_number] = {
+                    "name": name,
+                    "marks": []
+                }
+                print("Student added.")
+            else:
+                print("Name cannot be empty.")
 
-if __name__ == "__main__":
-    main()
-```
+    elif choice == "2":
+        roll_number = input("Enter roll number: ").strip()
 
-**Data organization:**
+        if roll_number not in students:
+            print("Student not found.")
+        else:
+            mark = float(input("Enter mark (0-100): "))
 
-- The outer dictionary uses the roll number as the key.
-- Each student's record is a nested dictionary.
-- A set stores unique course names.
-- A list stores the student's marks.
+            if 0 <= mark <= 100:
+                students[roll_number]["marks"].append(mark)
+                print("Mark added.")
+            else:
+                print("Mark must be between 0 and 100.")
+
+    elif choice == "3":
+        if not students:
+            print("No students added.")
+        else:
+            for roll_number, details in students.items():
+                marks = details["marks"]
+
+                print("\\nRoll Number:", roll_number)
+                print("Name:", details["name"])
+                print("Marks:", marks)
+
+                if marks:
+                    average = sum(marks) / len(marks)
+                    print("Average:", round(average, 2))
+                else:
+                    print("No marks recorded yet.")
+
+    elif choice == "4":
+        print("Exiting Student Management System.")
+        break
+
+    else:
+        print("Invalid option. Try again.")
+\`\`\`
+
+**Data structure:**
+
+- The main dictionary stores students using their roll numbers as keys.
+- Each student's details are stored in a nested dictionary.
+- A list stores the marks for each student.
 
 **Checklist**
 
-- [ ] Enroll a student with a unique roll number.
-- [ ] Store courses without duplicates.
-- [ ] Add and validate marks.
-- [ ] Calculate an average and grade.
-- [ ] Filter students by average.
-- [ ] Print an organized summary.
+- [ ] Add a student with a unique roll number.
+- [ ] Store the student's name.
+- [ ] Add marks to the student's list.
+- [ ] Display student details and marks.
+- [ ] Calculate the average when marks are available.
 
-**Limitation:** Records are stored in memory. The grading thresholds are example rules and can be changed.
+**Limitation:** This beginner version does not yet include grade calculation, course management, or permanent storage.
 
 ---
 
 ## 03 · Inventory Management System
 
-**Goal:** Manage stock, record restocking and sales, identify low-stock items, and calculate inventory value.
+**Goal:** Store products, update stock quantities, and display the current inventory.
 
-**Concepts:** Dictionaries, nested dictionaries, lists, tuples, iteration, sorting, and numeric conversion.
+**Concepts:** Dictionaries, nested dictionaries, loops, numeric conversion, and conditional statements.
 
-```python
+\`\`\`python
 inventory = {}
 
-# Each transaction is:
-# (action, item_code, quantity, unit_price)
-transactions = []
+while True:
+    print("\\n--- Inventory Management System ---")
+    print("1. Add Product")
+    print("2. Update Stock")
+    print("3. Display Inventory")
+    print("4. Exit")
 
+    choice = input("Choose an option: ")
 
-def add_item():
-    code = input("Item Code (e.g. SKU-101): ").strip().upper()
+    if choice == "1":
+        code = input("Enter product code: ").strip()
 
-    if not code:
-        print("Item code cannot be empty.")
-        return
+        if code in inventory:
+            print("This product code already exists.")
+        elif not code:
+            print("Product code cannot be empty.")
+        else:
+            name = input("Enter product name: ").strip()
+            quantity = int(input("Enter quantity: "))
+            price = float(input("Enter unit price: "))
 
-    if code in inventory:
-        print(f"Item {code} already exists.")
-        return
+            if name and quantity >= 0 and price >= 0:
+                inventory[code] = {
+                    "name": name,
+                    "quantity": quantity,
+                    "price": price
+                }
+                print("Product added.")
+            else:
+                print("Enter a valid name, quantity, and price.")
 
-    name = input("Item Name: ").strip()
+    elif choice == "2":
+        code = input("Enter product code: ").strip()
 
-    if not name:
-        print("Item name cannot be empty.")
-        return
+        if code not in inventory:
+            print("Product not found.")
+        else:
+            amount = int(input("Enter quantity to add: "))
 
-    try:
-        stock = int(input("Initial Stock: ").strip())
-        price = float(input("Unit Price: ").strip())
-        reorder = int(input("Reorder Level: ").strip())
-    except ValueError:
-        print("Invalid numeric input.")
-        return
+            if amount > 0:
+                inventory[code]["quantity"] += amount
+                print("Stock updated.")
+            else:
+                print("Quantity must be greater than zero.")
 
-    if stock < 0 or price < 0 or reorder < 0:
-        print("Values cannot be negative.")
-        return
+    elif choice == "3":
+        if not inventory:
+            print("Inventory is empty.")
+        else:
+            total_value = 0
 
-    inventory[code] = {
-        "name": name,
-        "stock": stock,
-        "unit_price": price,
-        "reorder_level": reorder
-    }
+            for code, details in inventory.items():
+                item_value = details["quantity"] * details["price"]
+                total_value += item_value
 
-    transactions.append(("ADD", code, stock, price))
-    print(f"Added {name} ({code}).")
+                print("\\nProduct Code:", code)
+                print("Name:", details["name"])
+                print("Quantity:", details["quantity"])
+                print("Unit Price:", details["price"])
+                print("Product Value:", item_value)
 
+            print("\\nTotal Inventory Value:", total_value)
 
-def update_stock(action):
-    code = input("Item Code: ").strip().upper()
-
-    if code not in inventory:
-        print("Item not found.")
-        return
-
-    try:
-        quantity = int(input("Quantity: ").strip())
-    except ValueError:
-        print("Invalid quantity.")
-        return
-
-    if quantity <= 0:
-        print("Quantity must be greater than zero.")
-        return
-
-    item = inventory[code]
-
-    if action == "SELL":
-        if quantity > item["stock"]:
-            print(f"Insufficient stock. Available: {item['stock']}.")
-            return
-        item["stock"] -= quantity
-
-    elif action == "RESTOCK":
-        item["stock"] += quantity
+    elif choice == "4":
+        print("Exiting Inventory Management System.")
+        break
 
     else:
-        print("Unknown stock action.")
-        return
+        print("Invalid option. Try again.")
+\`\`\`
 
-    transactions.append((action, code, quantity, item["unit_price"]))
-
-    print(
-        f"{action} recorded for {code}. "
-        f"New stock: {item['stock']}."
-    )
-
-
-def show_low_stock():
-    low_stock = [
-        (code, item)
-        for code, item in inventory.items()
-        if item["stock"] <= item["reorder_level"]
-    ]
-
-    if not low_stock:
-        print("All items are above reorder level.")
-        return
-
-    print("Low-stock items:")
-
-    for code, item in low_stock:
-        print(
-            f"- {code} | {item['name']} | Stock: {item['stock']} "
-            f"(Reorder at {item['reorder_level']})"
-        )
-
-
-def show_inventory_and_value():
-    if not inventory:
-        print("Inventory is empty.")
-        return
-
-    total_value = 0.0
-
-    for code, item in sorted(inventory.items()):
-        value = item["stock"] * item["unit_price"]
-        total_value += value
-
-        print(
-            f"{code} | {item['name']} | Stock: {item['stock']} | "
-            f"Price: {item['unit_price']:.2f} | Value: {value:.2f}"
-        )
-
-    print(f"Total Inventory Value: {total_value:.2f}")
-
-
-def show_transactions():
-    if not transactions:
-        print("No transactions recorded.")
-        return
-
-    for index, (action, code, quantity, price) in enumerate(
-        transactions, start=1
-    ):
-        print(
-            f"{index}. {action} | {code} | Quantity: {quantity} | "
-            f"Unit Price: {price:.2f}"
-        )
-
-
-def main():
-    while True:
-        print("\n--- Inventory Management System ---")
-        print("1. Add Item")
-        print("2. Restock Item")
-        print("3. Sell Item")
-        print("4. View Inventory and Total Value")
-        print("5. Low-Stock Alerts")
-        print("6. Transaction Log")
-        print("7. Exit")
-
-        choice = input("Choose: ").strip()
-
-        if choice == "1":
-            add_item()
-        elif choice == "2":
-            update_stock("RESTOCK")
-        elif choice == "3":
-            update_stock("SELL")
-        elif choice == "4":
-            show_inventory_and_value()
-        elif choice == "5":
-            show_low_stock()
-        elif choice == "6":
-            show_transactions()
-        elif choice == "7":
-            print("Exiting Inventory Management System.")
-            break
-        else:
-            print("Invalid choice.")
-
-
-if __name__ == "__main__":
-    main()
-```
-
-**Data organization:**
-
-- A dictionary stores each item using its item code.
-- A nested dictionary stores the item's details.
-- A list stores transactions.
-- Each transaction is a tuple containing an action, item code, quantity, and unit price.
+**Data structure:** A dictionary stores products using product codes as keys. Each product has a nested dictionary containing its name, quantity, and price.
 
 **Checklist**
 
-- [ ] Add an item with a unique code.
-- [ ] Validate stock, price, and reorder level.
-- [ ] Restock an item.
-- [ ] Record a sale without allowing negative stock.
-- [ ] Display inventory and calculate total value.
-- [ ] Identify items at or below the reorder level.
-- [ ] Display the transaction history.
+- [ ] Add a product with a unique code.
+- [ ] Store its name, quantity, and price.
+- [ ] Increase the stock quantity.
+- [ ] Display all products.
+- [ ] Calculate the total inventory value.
 
-**Limitations:** Data is stored in memory and is lost when the program exits. The example uses float for prices; a real financial application should use decimal.Decimal for exact decimal arithmetic. The transaction log records the unit price at the time of each transaction.
+**Limitation:** This beginner version only adds stock; selling products, low-stock alerts, and transaction history can be added in later projects.
 
 ---
 
