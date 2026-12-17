@@ -589,6 +589,22 @@ for key, value in host.items():
 
 These are dynamic views, not independent lists. They reflect changes made to the dictionary.
 
+
+### Dictionary membership checks
+
+The `in` operator checks whether a key exists in a dictionary. It does not search the dictionary's values.
+
+~~~python
+host = {"hostname": "srv-01", "ip": "10.10.1.5"}
+
+print("ip" in host)          # True: "ip" is a key
+print("10.10.1.5" in host)   # False: this is a value
+
+print("10.10.1.5" in host.values())  # True: search the values
+~~~
+
+Use `key in dictionary` for key lookup. Use `value in dictionary.values()` when you specifically need to check values.
+
 ---
 
 # 15 · Dictionary Methods
