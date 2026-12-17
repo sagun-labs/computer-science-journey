@@ -416,6 +416,21 @@ print(t[1:3])      # (2, 2)
 
 > **Important:** A tuple is immutable, but it can contain a mutable object such as a list. The tuple's references cannot be replaced, but the nested list may still change. A tuple is hashable only if all its elements are hashable.
 
+### A mutable object inside a tuple
+
+The tuple itself cannot be changed, but a mutable object stored inside it can still be modified.
+
+~~~python
+record = ("server-01", ["ssh", "https"])
+
+record[1].append("dns")  # Valid: modifies the nested list
+print(record)
+
+# record[1] = ["http"]  # TypeError: cannot replace a tuple element
+~~~
+
+The tuple still contains the same list object; only that list's contents changed.
+
 ---
 
 # 10 · Sets
