@@ -897,11 +897,11 @@ These are typical complexities, not guarantees for every situation. A tuple supp
 
 **Concepts:** Dictionaries, input, strings, loops, and conditional statements.
 
-\`\`\`python
+```python
 contacts = {}
 
 while True:
-    print("\\n--- Contact Book ---")
+    print("\n--- Contact Book ---")
     print("1. Add Contact")
     print("2. Search Contact")
     print("3. Display All Contacts")
@@ -941,7 +941,7 @@ while True:
 
     else:
         print("Invalid option. Try again.")
-\`\`\`
+```
 
 **Data structure:** A dictionary stores each contact's name as the key and phone number as the value.
 
@@ -962,11 +962,11 @@ while True:
 
 **Concepts:** Dictionaries, lists, loops, numeric conversion, and conditional statements.
 
-\`\`\`python
+```python
 students = {}
 
 while True:
-    print("\\n--- Student Management System ---")
+    print("\n--- Student Management System ---")
     print("1. Add Student")
     print("2. Add Marks")
     print("3. Display Students")
@@ -1014,7 +1014,7 @@ while True:
             for roll_number, details in students.items():
                 marks = details["marks"]
 
-                print("\\nRoll Number:", roll_number)
+                print("\nRoll Number:", roll_number)
                 print("Name:", details["name"])
                 print("Marks:", marks)
 
@@ -1030,7 +1030,7 @@ while True:
 
     else:
         print("Invalid option. Try again.")
-\`\`\`
+```
 
 **Data structure:**
 
@@ -1056,11 +1056,11 @@ while True:
 
 **Concepts:** Dictionaries, nested dictionaries, loops, numeric conversion, and conditional statements.
 
-\`\`\`python
+```python
 inventory = {}
 
 while True:
-    print("\\n--- Inventory Management System ---")
+    print("\n--- Inventory Management System ---")
     print("1. Add Product")
     print("2. Update Stock")
     print("3. Display Inventory")
@@ -1114,13 +1114,13 @@ while True:
                 item_value = details["quantity"] * details["price"]
                 total_value += item_value
 
-                print("\\nProduct Code:", code)
+                print("\nProduct Code:", code)
                 print("Name:", details["name"])
                 print("Quantity:", details["quantity"])
                 print("Unit Price:", details["price"])
                 print("Product Value:", item_value)
 
-            print("\\nTotal Inventory Value:", total_value)
+            print("\nTotal Inventory Value:", total_value)
 
     elif choice == "4":
         print("Exiting Inventory Management System.")
@@ -1128,7 +1128,7 @@ while True:
 
     else:
         print("Invalid option. Try again.")
-\`\`\`
+```
 
 **Data structure:** A dictionary stores products using product codes as keys. Each product has a nested dictionary containing its name, quantity, and price.
 
