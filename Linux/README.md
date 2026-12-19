@@ -24,7 +24,7 @@ New to this section? Follow the notes in order:
 | 02 | [Linux Filesystem Hierarchy](Linux-Filesystem-Hierarchy.md) | The root directory and the purpose of important system directories |
 | 03 | [Navigating the Filesystem](Navigating-the-Filesystem.md) | Paths, directories, listing contents, and finding your way around |
 | 04 | [Creating, Removing, and Managing Files](Creating-Removing-and-Managing-Files.md) | Creating directories, handling timestamps, copying, moving, removing, and linking files |
-| 05 | [Reading and Viewing Files](Reading-and-Viewing-Files.md) | Displaying file contents, using pagers, numbering lines, and editing files in the terminal |
+| 05 | [Reading and Viewing Files](Reading-and-Viewing-Files.md) | Displaying file contents, using pagers, numbering lines, and editing files in the terminal |\n| 06 | [Searching and Processing Text](Searching-and-Processing-Text.md) | Searching, counting, sorting, extracting, transforming, and processing text |
 
 ### Full topic outline
 
@@ -67,7 +67,7 @@ Linux/
 ├── Linux-Filesystem-Hierarchy.md
 ├── Navigating-the-Filesystem.md
 ├── Creating-Removing-and-Managing-Files.md
-└── Reading-and-Viewing-Files.md
+├── Reading-and-Viewing-Files.md\n└── Searching-and-Processing-Text.md
 ```
 
 ---
