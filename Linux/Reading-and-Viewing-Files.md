@@ -14,10 +14,11 @@
 - [2. `less` — View files interactively](#2-less--view-files-interactively)
 - [3. `more` — View files page by page](#3-more--view-files-page-by-page)
 - [4. `head` — Display the beginning of files](#4-head--display-the-beginning-of-files)
-- [5. `tac` — Display files in reverse](#5-tac--display-files-in-reverse)
-- [6. `nl` — Number lines](#6-nl--number-lines)
-- [7. Terminal text editors](#7-terminal-text-editors)
-- [8. Choosing the right command](#8-choosing-the-right-command)
+- [5. `tail` — Display the end of files](#5-tail--display-the-end-of-files)
+- [6. `tac` — Display files in reverse](#6-tac--display-files-in-reverse)
+- [7. `nl` — Number lines](#7-nl--number-lines)
+- [8. Terminal text editors](#8-terminal-text-editors)
+- [9. Choosing the right command](#9-choosing-the-right-command)
 
 ## 1. `cat` — Display and concatenate files
 
@@ -99,7 +100,21 @@ Displays the first part of a file. By default, it prints the first 10 lines.
 
 **Remember:** Lines and bytes are different. A byte count does not necessarily correspond to the same number of visible characters, especially in UTF-8 text.
 
-## 5. `tac` — Display files in reverse
+## 5. `tail` — Display the end of files
+
+Displays the last part of a file. By default, it prints the last 10 lines. It is especially useful when checking the newest entries in log files.
+
+| Command | What it does |
+|---|---|
+| `tail file.txt` | Displays the last 10 lines. |
+| `tail -n 20 file.txt` | Displays the last 20 lines. |
+| `tail -n 5 file.txt` | Displays the last 5 lines. |
+| `tail -c 100 file.txt` | Displays the last 100 bytes. |
+| `tail -f logfile.txt` | Keeps the file open and displays new lines as they are added. |
+
+**Remember:** `head` shows the beginning of a file, while `tail` shows the end. The `-f` option is useful for monitoring a log while it is being updated. Press `Ctrl + C` to stop following the file.
+
+## 6. `tac` — Display files in reverse
 
 **Meaning:** `cat` written backwards.
 
@@ -112,7 +127,7 @@ Displays input records in reverse order. By default, a record is a line, so the 
 
 **Good to know:** `tac` reverses the order of records; it does not reverse the characters inside each line.
 
-## 6. `nl` — Number lines
+## 7. `nl` — Number lines
 
 **Meaning:** Number Lines.
 
@@ -128,7 +143,7 @@ Reads a file and adds line numbers to its output. By default, `nl` numbers non-e
 
 ---
 
-## 7. Terminal text editors
+## 8. Terminal text editors
 
 A text editor lets you create and modify files instead of only viewing their contents. Linux provides several terminal-based editors, each with a different workflow.
 
@@ -202,7 +217,7 @@ GNU Emacs is an extensible text editor with a large set of built-in features and
 
 ---
 
-## 8. Choosing the right command
+## 9. Choosing the right command
 
 You do not need to use every command for every file. Choose based on what you want to do.
 
@@ -212,6 +227,7 @@ You do not need to use every command for every file. Choose based on what you wa
 | Read a long file and move in both directions | `less` |
 | View a file page by page | `more` |
 | Inspect the beginning of a file | `head` |
+| Inspect the end of a file or follow new log entries | `tail` |
 | Display records in reverse order | `tac` |
 | Add line numbers to output | `nl` |
 | Make a quick terminal edit | `nano` |
