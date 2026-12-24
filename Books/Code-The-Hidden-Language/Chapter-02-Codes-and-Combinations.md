@@ -89,15 +89,15 @@ Repeated multiplication can be written using exponents:
 
 | Positions (`n`) | Number of combinations |
 |:---:|:---:|
-| 1 | 2¹ = 2 |
-| 2 | 2² = 4 |
-| 3 | 2³ = 8 |
-| 4 | 2⁴ = 16 |
+| 1 | $2^1 = 2$ |
+| 2 | $2^2 = 4$ |
+| 3 | $2^3 = 8$ |
+| 4 | $2^4 = 16$ |
 
 <blockquote>
 **The general rule**
 
-`Number of combinations = 2ⁿ`
+$\text{Number of combinations} = 2^n$
 
 Here, `n` is the number of positions in the sequence.
 </blockquote>
