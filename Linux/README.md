@@ -26,6 +26,7 @@ New to this section? Follow the notes in order:
 | 04 | [Creating, Removing, and Managing Files](Creating-Removing-and-Managing-Files.md) | Creating directories, handling timestamps, copying, moving, removing, and linking files |
 | 05 | [Reading and Viewing Files](Reading-and-Viewing-Files.md) | Displaying file contents with `cat`, `head`, and `tail`, using pagers, numbering lines, and editing files in the terminal |
 | 06 | [Searching and Processing Text](Searching-and-Processing-Text.md) | Searching, counting, sorting, extracting, transforming, and processing text |
+| 07 | [Bash Configuration and Customization](Bash-Configuration-and-Customization.md) | Bash, configuration files, aliases, environment variables, and safe shell customisation |
 
 ### Full topic outline
 
@@ -35,8 +36,8 @@ New to this section? Follow the notes in order:
 4. Creating, removing, and managing files
 5. Reading and viewing files
 6. Searching and processing text
-7. Understanding files and directories
-8. Bash configuration and customization
+7. Bash configuration and customization
+8. Understanding files and directories
 9. Bash fundamentals
 10. Streams, redirection, and pipes
 11. Permissions and ownership
@@ -68,7 +69,9 @@ Linux/
 ├── Linux-Filesystem-Hierarchy.md
 ├── Navigating-the-Filesystem.md
 ├── Creating-Removing-and-Managing-Files.md
-├── Reading-and-Viewing-Files.md\n└── Searching-and-Processing-Text.md
+├── Reading-and-Viewing-Files.md
+├── Searching-and-Processing-Text.md
+└── Bash-Configuration-and-Customization.md
 ```
 
 ---
