@@ -68,9 +68,9 @@ That makes each Braille position a **binary element**: it has exactly two possib
 
 There are six positions, so the number of possible patterns is:
 
-$
-2^6 = 64
-$
+
+$2^6 = 64$
+
 
 > **One six-dot cell can form 64 different patterns.**
 >
