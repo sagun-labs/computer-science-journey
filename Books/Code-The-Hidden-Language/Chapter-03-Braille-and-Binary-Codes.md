@@ -68,9 +68,9 @@ That makes each Braille position a **binary element**: it has exactly two possib
 
 There are six positions, so the number of possible patterns is:
 
-[
+$
 2^6 = 64
-]
+$
 
 > **One six-dot cell can form 64 different patterns.**
 >
@@ -228,7 +228,7 @@ These ideas are not limited to Braille. Similar techniques appear in other syste
 - Braille represents written information using patterns of raised dots.
 - A standard Braille cell has six positions arranged in two columns and three rows.
 - Each position can be raised or flat: two possible states.
-- Six binary positions create (2^6 = 64) possible patterns.
+- Six binary positions create $2^6 = 64$ possible patterns.
 - Grade 2 Braille uses contractions and context to represent more meanings with the same patterns.
 - Indicators can change how later patterns are interpreted.
 - A number indicator and a letter indicator act as shift codes.
