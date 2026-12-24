@@ -80,9 +80,9 @@ The exact physical layout can vary, but the important idea is that one conductor
 
 This reduces the number of wires from four to three — a **25% reduction**.
 
-[
+$$
 \frac{4-3}{4}\times 100 = 25\%
-]
+$$
 
 **Important:** Sharing a common connection does not mean that both circuits become one uncontrolled circuit. Each signal path still has its own switch and receiver and can operate independently.
 
@@ -141,17 +141,17 @@ This is why long-distance electrical communication becomes difficult.
 
 Ohm's law describes the relationship between voltage, current, and resistance:
 
-[
+$$
 I = \frac{V}{R}
-]
+$$
 
 Where:
 
 | Symbol | Meaning | Unit |
 |---|---|---|
-| (I) | Electric current | Ampere (A) |
-| (V) | Voltage | Volt (V) |
-| (R) | Resistance | Ohm (Ω) |
+| $I$ | Electric current | Ampere (A) |
+| $V$ | Voltage | Volt (V) |
+| $R$ | Resistance | Ohm (Ω) |
 
 If voltage remains constant while resistance increases, the current decreases.
 
@@ -165,15 +165,15 @@ Suppose a simple circuit has:
 
 The total resistance is:
 
-[
+$$
 R_{total}=4+1=5\ \Omega
-]
+$$
 
 Using Ohm's law:
 
-[
+$$
 I=\frac{3}{5}=0.6\ A
-]
+$$
 
 So the current in this simplified circuit is **0.6 A**.
 
