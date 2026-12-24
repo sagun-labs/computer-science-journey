@@ -181,23 +181,23 @@ The analogy is useful for building intuition, but electricity is not literally w
 
 For a component that follows Ohm's law, current is related to voltage and resistance:
 
-[
+$$
 I = rac{V}{R}
-]
+$$
 
 Where:
 
-- (I) = current, in amperes (A)
-- (V) = voltage, in volts (V)
-- (R) = resistance, in ohms (Ω)
+- $I$ = current, in amperes (A)
+- $V$ = voltage, in volts (V)
+- $R$ = resistance, in ohms (Ω)
 
 **Example from the flashlight:**
 
 Two 1.5 V batteries connected in series provide 3 V. If the bulb has a resistance of about 4 Ω:
 
-[
+$$
 I = rac{3}{4} = 0.75\text{ A}
-]
+$$
 
 So the current is 0.75 A, or 750 mA.
 
@@ -228,15 +228,15 @@ The bulb therefore converts electrical energy mainly into light and heat.
 - Measured in **watts (W)**.
 - For a simple electrical circuit:
 
-[
+$$
 P = V \times I
-]
+$$
 
 For the flashlight example:
 
-[
+$$
 P = 3 \times 0.75 = 2.25\text{ W}
-]
+$$
 
 The bulb is using electrical power at a rate of 2.25 watts.
 
@@ -280,8 +280,8 @@ Computers use electrical circuits containing components that can represent and m
 - Batteries use chemical reactions to convert chemical energy into electrical energy.
 - Conductors allow charge to move more easily; insulators resist that movement.
 - Voltage, current, and resistance describe different aspects of a circuit.
-- Ohm's law relates voltage, current, and resistance: (I = V/R).
-- Electrical power can be calculated with (P = V \times I).
+- Ohm's law relates voltage, current, and resistance: $I = \frac{V}{R}$.
+- Electrical power can be calculated with $P = V \times I$.
 - An open or closed switch gives a simple two-state system, linking circuits to binary logic.
 
 ## Chapter 04 in One Picture
