@@ -46,11 +46,12 @@ Rather than treating a computer as a mysterious machine, it helps reveal how man
 | 05 | **Seeing Around Corners** | [Explore notes →](Chapter-05-Seeing-Around-Corners.md) |
 | 06 | **Telegraphs and Relays** | [Explore notes →](Chapter-06-Telegraphs-and-Relays.md) |
 | 07 | **Our Ten Digits** | [Explore notes →](Chapter-07-Our-Ten-Digits.md) |
+| 08 | **Alternatives to Ten** | [Explore notes →](Chapter-08-Alternatives-to-Ten.md) |
 
 <details>
 <summary><strong>📚 Reading progress</strong></summary>
 
-Seven chapter note files are currently available. More will be added as the reading and note-taking continue.
+Eight chapter note files are currently available. More will be added as the reading and note-taking continue.
 
 </details>
 
